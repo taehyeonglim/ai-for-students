@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기대지 말고, 속이지 말고, 성장에 쓰자</title>
+<meta name="claude:search" content="대학생을 위한 AI 공부법 웹북. 들어가며(같은 도구, 정반대의 경험), 1부 AI와 함께 공부하는 캠퍼스(1장 이미 95%가 쓴다, 2장 수업마다 규칙이 다르다), 2부 기대면 생기는 일(3장 인지적 빚과 인지적 항복, 4장 아는 것 같은 착각과 셀프 체크), 3부 선을 넘는 순간(5장 부정행위와 그럴듯한 오류, 6장 억울하지 않으려면), 4부 나를 키우는 습관(7장 맡길 일과 맡기면 안 되는 일, 8장 튜터로 쓰는 질문법과 복사해 쓰는 프롬프트, 9장 세 번 확인과 두 문장 사용 표기, 10장 공부 루틴), 5부 에이전트 시대, 방향은 내가(11장 AI가 일을 하기 시작했다, 12장 역할이 바뀐다, 13장 다섯 가지 힘, 14장 다섯 가지 힘의 실제, 15장 졸업까지의 설계), 마치며(길의 주인은 결국 나다), 부록(셀프 체크 카드, 질문 카드, 과제용 사용 표기 문구, 도구 단계와 비용), 용어 사전.">
+<meta name="theme-color" content="#fbfbfc">
+<meta name="description" content="대학생을 위한 AI 공부법. AI에 기대지 않고, 부정행위의 선을 넘지 않고, 공부를 더 깊게 하는 데 쓰는 습관과 에이전트 시대에 필요한 힘을 다룹니다.">
+<link rel="icon" href="https://taehyeonglim.github.io/ai-for-students/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="https://taehyeonglim.github.io/ai-for-students/favicon-32.png">
+<link rel="apple-touch-icon" href="https://taehyeonglim.github.io/ai-for-students/apple-touch-icon.png">
+<link rel="canonical" href="https://taehyeonglim.github.io/ai-for-students/">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="기대지 말고, 속이지 말고, 성장에 쓰자">
+<meta property="og:title" content="기대지 말고, 속이지 말고, 성장에 쓰자: 대학생을 위한 AI 공부법">
+<meta property="og:description" content="AI를 정답 기계가 아니라 나를 키우는 튜터로 쓰는 법, 선을 넘지 않는 법, 에이전트 시대에 필요한 다섯 가지 힘을 다룬 대학생용 웹북. 글 임태형.">
+<meta property="og:url" content="https://taehyeonglim.github.io/ai-for-students/">
+<meta property="og:image" content="https://taehyeonglim.github.io/ai-for-students/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="짙은 초록 바탕에 책 제목 '기대지 말고, 속이지 말고, 성장에 쓰자'와 새싹 그림">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기대지 말고, 속이지 말고, 성장에 쓰자">
+<meta name="twitter:description" content="대학생을 위한 AI 공부법. 글 임태형.">
+<meta name="twitter:image" content="https://taehyeonglim.github.io/ai-for-students/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbfc,#14171c);--ink:light-dark(#1b1f27,#e6e8ec);--soft:light-dark(#5a6170,#a3aab6);
+--line:light-dark(#e3e5ea,#2b3038);--panel:light-dark(#ffffff,#1b1f26);
+--deep:light-dark(#1d5a45,#7fd1ac);--deepbg:light-dark(#1d5a45,#0f2a20);--acc:light-dark(#b45309,#f6ad55);--accbg:light-dark(#fff7e8,#2b2112)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{font-family:"Gowun Batang",serif;line-height:1.25;font-weight:700}
+a{color:var(--deep)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.preview{background:var(--acc);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+header.hero{background:var(--deepbg);color:#f2f7f4}
+.hero .in{max-width:1100px;margin:0 auto;padding:56px 20px 48px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,52px);margin:0 0 16px;line-height:1.1}
+.hero .sub{font-size:19px;color:#cfe6da;margin:0 0 24px}
+.hero .by{font-size:15px;color:#a7c9b8}
+.hero svg{width:100%;height:auto}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);padding-top:40px}}
+nav.toc{border-bottom:1px solid var(--line);padding:32px 0}
+nav.toc h2{font-size:22px;margin:0 0 12px}
+.toc ol{list-style:none;padding:0;margin:0}
+.toc .part{margin:16px 0 4px;font-weight:700;color:var(--soft);font-size:15px}
+.toc li{padding:3px 0}
+.toc .soon{color:var(--soft)}
+.toc .soon::after{content:" 준비 중";font-size:13px;margin-left:6px;padding:1px 7px;border:1px solid var(--line);border-radius:10px}
+section.ch{padding:56px 0 24px;border-bottom:1px solid var(--line)}
+.kicker{color:var(--acc);font-weight:700;font-size:15px;margin:0}
+section.ch h2{font-size:clamp(28px,4.5vw,38px);margin:6px 0 24px}
+h3{font-size:22px;margin:40px 0 12px}
+p{margin:0 0 18px}
+.term{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:4px;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit}
+.term:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.box{border-radius:10px;padding:18px 20px;margin:28px 0}
+.sum{background:var(--accbg);border-left:4px solid var(--acc)}
+.sum b{display:block;font-size:14px;color:var(--acc);margin-bottom:4px}
+.q{background:var(--panel);border:1px solid var(--line)}
+.q b{display:block;font-size:14px;color:var(--deep);margin-bottom:6px}
+.q ul{margin:0;padding-left:20px}
+.scene{background:var(--panel);border:1px solid var(--line)}
+.scene b,.mine b{color:var(--deep)}
+.next{display:inline-block;margin:8px 0 24px;font-weight:700;text-decoration:none}
+table{border-collapse:collapse;width:100%;margin:20px 0 8px;font-size:15px;line-height:1.55}
+th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+th{color:var(--soft);font-weight:500;font-size:14px}
+.note{font-size:14px;color:var(--soft)}
+.scroll{overflow-x:auto}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:12px 0 22px}
+.ba div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.6}
+.ba div:last-child{border-color:var(--deep)}
+.ba span{display:block;font-size:13px;color:var(--soft);margin-bottom:4px}
+@media(max-width:560px){.ba{grid-template-columns:minmax(0,1fr)}}
+.steps{margin:20px 0}
+.steps div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.steps i{display:block;height:28px;border-radius:6px;background:var(--deep);opacity:.85}
+.steps em{font-style:normal;font-size:13px;color:var(--soft)}
+figure{margin:24px 0}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.layers{margin:20px 0;display:grid;gap:8px}
+.layers div{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:12px 16px;font-size:15px;line-height:1.6}
+.layers div:first-child{border-color:var(--acc);background:var(--accbg)}
+.layers b{display:block;font-family:"Gowun Batang",serif;font-size:17px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:20px 0}
+.flow div{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5}
+.flow b{display:block;font-size:15px;color:var(--deep);margin-bottom:2px}
+.flow .me{border-color:var(--acc);background:var(--accbg)}.flow .me b{color:var(--acc)}
+@media(max-width:600px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 4px}
+.nums div{font-size:14px;color:var(--soft);line-height:1.4}
+.nums b{display:block;font-family:"Gowun Batang",serif;font-size:clamp(28px,5vw,40px);color:var(--acc);line-height:1.1}
+@media(max-width:560px){.nums{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.flow.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:600px){.flow.two,.flow.three{grid-template-columns:minmax(0,1fr)}}
+.tips{padding-left:22px;margin:16px 0}
+.check{list-style:none;padding-left:0;margin:10px 0 18px}
+.check li{position:relative;padding-left:30px;margin:8px 0}
+.check li::before{content:"";position:absolute;left:2px;top:5px;width:16px;height:16px;border:1.5px solid var(--acc);border-radius:4px}
+h4{margin:22px 0 4px;font-size:17px;font-family:"Gowun Batang",serif}
+.tips li{margin:10px 0;padding-left:4px}
+#glossary dl{margin:0}
+#glossary dt{font-weight:700;margin-top:14px}
+#glossary dd{margin:2px 0 0;color:var(--soft)}
+footer{padding:40px 0 64px;font-size:15px;color:var(--soft)}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:2px solid var(--acc);box-shadow:0 -8px 24px rgba(0,0,0,.12);padding:18px 20px 24px;transform:translateY(110%);transition:transform .2s;z-index:10}
+.sheet.on{transform:none}
+@media(prefers-reduced-motion:reduce){.sheet{transition:none}}
+.sheet .in{max-width:720px;margin:0 auto;position:relative}
+.sheet h4{margin:0 0 6px;font-size:18px;font-family:"Gowun Batang",serif}
+.sheet p{margin:0;font-size:16px}
+.sheet button{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border:0;background:none;color:var(--soft);font-size:24px;cursor:pointer}
+.preview{color:light-dark(#fff,#1f1405)}
+.ba div p{margin:0;font-family:"Gowun Batang",serif;font-size:18px;line-height:1.55}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.three div{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.6}
+.three b{display:block;font-family:"Gowun Batang",serif;font-size:17px;color:var(--deep);margin-bottom:4px}
+@media(max-width:600px){.three{grid-template-columns:minmax(0,1fr)}}
+.src{font-size:13px;color:var(--soft);line-height:1.6;margin-top:28px}
+.src b{font-weight:500}
+blockquote{margin:20px 0;padding:14px 18px;border-left:4px solid var(--deep);background:var(--panel);border-radius:0 10px 10px 0;font-size:16px}
+blockquote p{margin:0 0 8px}blockquote p:last-child{margin:0}
+.prompt{position:relative;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--deep);border-radius:10px;padding:14px 18px;margin:12px 0}
+.prompt b{display:block;font-size:14px;color:var(--deep);margin-bottom:4px}
+.prompt p{margin:0 0 6px;font-family:"Gowun Batang",serif;font-size:18px;line-height:1.55;padding-right:64px}
+.prompt span{font-size:14px;color:var(--soft)}
+.prompt .copy{position:absolute;top:10px;right:10px;min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--deep);font:500 14px "IBM Plex Sans KR",sans-serif;cursor:pointer}
+.prompt .copy:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hits{margin-top:16px;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft)}
+.hits img{height:20px;width:auto;display:block}
+</style>
+</head>
+<body>
+
+
+<header class="hero">
+ <div class="in">
+  <div>
+   <h1>기대지 말고,<br>속이지 말고,<br>성장에 쓰자</h1>
+   <p class="sub">대학생을 위한 AI 공부법</p>
+   <p class="by">임태형 · 전주교육대학교</p>
+  </div>
+  <svg viewBox="0 0 440 300" role="img" aria-label="AI 창에서 나온 답이 학생의 노트를 거쳐 자라나는 새싹으로 이어지는 그림">
+   <rect x="20" y="58" width="160" height="112" rx="10" fill="#14402f" stroke="#6fae92" stroke-width="2"/>
+   <rect x="20" y="58" width="160" height="22" rx="10" fill="#2b6b52"/>
+   <circle cx="34" cy="69" r="4" fill="#cfe6da"/><circle cx="46" cy="69" r="4" fill="#cfe6da"/>
+   <rect x="34" y="94" width="96" height="20" rx="8" fill="#2b6b52"/>
+   <rect x="66" y="124" width="100" height="20" rx="8" fill="#f2f7f4"/>
+   <text x="44" y="108" font-family="IBM Plex Sans KR,sans-serif" font-size="12" fill="#cfe6da">이거 설명해 줘</text>
+   <text x="76" y="138" font-family="IBM Plex Sans KR,sans-serif" font-size="12" fill="#14402f">AI의 답</text>
+   <path d="M100 172 L100 200 L82 214" stroke="#7fb79e" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+   <rect x="24" y="214" width="150" height="66" rx="8" fill="#f2f7f4"/>
+   <path d="M40 236 h100 M40 252 h80 M40 268 h110" stroke="#9cb8aa" stroke-width="2"/>
+   <text x="148" y="236" font-family="IBM Plex Sans KR,sans-serif" font-size="12" font-weight="700" fill="#b45309">내 말로</text>
+   <path d="M182 246 C230 246 240 200 268 200" stroke="#f6ad55" stroke-width="3" fill="none"/>
+   <path d="M262 192 L272 200 L262 208" stroke="#f6ad55" stroke-width="3" fill="none"/>
+   <path d="M340 276 L340 150" stroke="#7fd1ac" stroke-width="5" stroke-linecap="round"/>
+   <path d="M340 196 C312 186 296 162 300 140 C326 146 340 168 340 196 Z" fill="#7fd1ac"/>
+   <path d="M340 168 C368 158 384 132 380 108 C352 114 338 140 340 168 Z" fill="#a7e3c7"/>
+   <path d="M290 280 h100" stroke="#6fae92" stroke-width="3" stroke-linecap="round"/>
+   <text x="340" y="70" text-anchor="middle" font-family="IBM Plex Sans KR,sans-serif" font-size="14" font-weight="700" fill="#f6ad55">성장</text>
+  </svg>
+ </div>
+</header>
+
+<div class="wrap">
+<nav class="toc" id="toc">
+ <h2>차례</h2>
+ <ol>
+  <li><a href="#intro">들어가며: 같은 도구, 정반대의 경험</a></li>
+  <li class="part">1부 AI와 함께 공부하는 캠퍼스</li>
+  <li><a href="#ch1">1장 이미 95%가 쓴다</a></li>
+  <li><a href="#ch2">2장 수업마다 규칙이 다르다</a></li>
+  <li class="part">2부 기대면 생기는 일</li>
+  <li><a href="#ch3">3장 인지적 빚과 인지적 항복</a></li><li><a href="#ch4">4장 아는 것 같은 착각</a></li>
+  <li class="part">3부 선을 넘는 순간</li>
+  <li><a href="#ch5">5장 부정행위와 그럴듯한 오류</a></li><li><a href="#ch6">6장 억울하지 않으려면</a></li>
+  <li class="part">4부 나를 키우는 습관</li>
+  <li><a href="#ch7">7장 맡길 일과 맡기면 안 되는 일</a></li><li><a href="#ch8">8장 튜터로 쓰는 질문법</a></li><li><a href="#ch9">9장 세 번 확인하고, 두 문장으로 밝히기</a></li><li><a href="#ch10">10장 수업 전·중·복습·과제·시험 루틴</a></li>
+  <li class="part">5부 에이전트 시대, 방향은 내가</li>
+  <li><a href="#ch11">11장 AI가 일을 하기 시작했다</a></li><li><a href="#ch12">12장 역할이 바뀐다</a></li><li><a href="#ch13">13장 다섯 가지 힘</a></li><li><a href="#ch14">14장 다섯 가지 힘의 실제</a></li><li><a href="#ch15">15장 졸업까지의 설계</a></li>
+  <li class="part">끝맺음</li>
+  <li><a href="#outro">마치며 길의 주인은 결국 나다</a></li>
+  <li><a href="#appendix">부록: 셀프 체크 카드, 질문 카드, 사용 표기 문구, 도구 단계와 비용</a></li>
+  <li><a href="#glossary">부록: 용어 사전</a></li>
+ </ol>
+</nav>
+
+<section class="ch" id="intro">
+ <p class="kicker">들어가며</p>
+ <h2>같은 도구, 정반대의 경험</h2>
+ <p>2026년 3월, 영국의 고등교육정책연구소 <button class="term" data-t="hepi">HEPI</button>가 대학생들에게 AI를 어떻게 쓰는지 물은 조사 결과를 내놓았습니다. 숫자도 놀라웠지만, 제 눈을 붙잡은 건 학생들이 직접 적은 짧은 답 두 개였습니다.</p>
+ <div class="ba">
+  <div><span>학생 A</span><p>“지루한 작업 시간을 아껴, 비판적 분석과 깊은 이해에 집중할 수 있었다.”</p></div>
+  <div><span>학생 B</span><p>“나는 뇌를 전혀 쓰지 않고 있다.”</p></div>
+ </div>
+ <p>두 학생은 아마 비슷한 도구를 썼을 겁니다. 같은 해에, 비슷한 과제를 하면서요. 그런데 한 사람은 AI 덕분에 더 깊이 생각하게 됐다고 말하고, 다른 한 사람은 생각을 아예 멈췄다고 말합니다. 차이를 만든 것은 도구가 아니라 쓰는 사람의 태도였습니다.</p>
+ <p>이 책은 학생 A 쪽으로 가는 길을 다룹니다. 저는 교육대학에서 예비교사를 가르치고, 전국의 대학을 다니며 교수님들께 AI 시대의 수업 이야기를 합니다. 그 자리에서 가장 자주 듣는 걱정이 학생들이 AI에 기대 버린다는 것입니다. 그런데 학생들을 만나 보면 걱정은 학생 쪽에도 똑같이 있습니다. 써도 되는지, 어디까지 써도 되는지, 쓰면 내 실력이 줄어드는 건 아닌지. 이 책은 그 물음에 학생의 자리에서 답해 보려는 시도입니다.</p>
+
+ <h3>제목에 담은 세 가지</h3>
+ <p>제목은 세 개의 짧은 약속입니다. 책의 큰 줄기도 이 셋을 따라갑니다.</p>
+ <div class="three">
+  <div><b>기대지 말고</b>생각을 통째로 맡기면 무엇이 줄어드는지 봅니다. 2부의 이야기입니다.</div>
+  <div><b>속이지 말고</b>한 번의 클릭이 부정행위가 되는 순간과, 반대로 억울한 누명을 피하는 법을 봅니다. 3부의 이야기입니다.</div>
+  <div><b>성장에 쓰자</b>AI를 정답 기계가 아니라 나를 키우는 튜터로 쓰는 습관을 익힙니다. 4부와 5부의 이야기입니다.</div>
+ </div>
+ <p>AI를 쓰지 말자는 책이 아닙니다. 이미 거의 모든 대학생이 쓰고 있고, 앞으로 일할 곳에서도 쓰게 될 겁니다. 묻고 싶은 건 하나입니다. 이 도구를 쓰고 난 뒤, 나는 조금이라도 더 자랐는가.</p>
+
+ <h3>읽는 방법</h3>
+ <p>1부는 지금 캠퍼스의 모습과 수업 규칙을, 2부는 AI에 기댈 때 생기는 일을, 3부는 선을 넘는 순간과 나를 지키는 법을 다룹니다. 4부는 오늘부터 바꿀 수 있는 공부 습관이고, 5부는 AI가 대답을 넘어 일을 하기 시작한 시대에 졸업까지 무엇을 준비할지 다룹니다. 순서대로 읽어도 되고, 당장 과제가 급하다면 4부부터 펼쳐도 됩니다.</p>
+ <p>밑줄 친 낱말을 누르면 화면 아래에 뜻이 뜹니다. 장마다 끝에 한 줄 요약과 스스로 답해 볼 질문을 붙였습니다.</p>
+ <p class="note">통계와 사건은 2026년 11월까지 나온 보고서와 보도를 따랐습니다. 이 분야는 빨리 바뀌니, 숫자는 그 무렵의 기록으로 읽어 주세요.</p>
+ <p class="src"><b>출처</b> HEPI (2026.03). Student Generative AI Survey 2026. 요약: The Decoder (2026.03.21).</p>
+ <a class="next" href="#ch1">→ 1장에서는 대학생들이 실제로 AI를 얼마나, 어떻게 쓰는지 봅니다</a>
+</section>
+
+<section class="ch" id="ch1">
+ <p class="kicker">1부 AI와 함께 공부하는 캠퍼스 · 1장</p>
+ <h2>이미 95%가 쓴다</h2>
+ <p>밤 11시, 다음 날 아침까지 내야 하는 보고서가 있습니다. 노트북을 열고, 한글 파일보다 먼저 AI 창을 엽니다. 주제를 붙여 넣고 “개요 좀 잡아 줘”라고 적습니다. 낯선 장면이 아닐 겁니다. 이제 이건 몇몇 학생의 이야기가 아닙니다.</p>
+
+ <h3>숫자로 본 캠퍼스</h3>
+ <p>들어가며에서 소개한 HEPI 조사는 2025년 12월 영국 학부생 1,054명에게 물었습니다. 결과를 세 숫자로 줄이면 이렇습니다.</p>
+ <div class="nums">
+  <div><b>95%</b>AI를 쓰는 학부생. 2024년에는 66%였습니다.</div>
+  <div><b>12%</b>AI가 쓴 글을 과제에 그대로 낸 학생. 2024년 3%, 2025년 8%에서 늘었습니다.</div>
+  <div><b>1/10</b>책이나 논문을 거의 찾아보지 않는 학생.</div>
+ </div>
+ <p>첫 번째 숫자는 놀랍지 않을 수 있습니다. 두 해 만에 66%가 95%가 됐으니, 이제 AI를 안 쓰는 학생이 드문 쪽입니다. 눈여겨볼 건 나머지 두 숫자입니다. AI가 쓴 글을 손대지 않고 내는 학생이 해마다 늘고, 열 명 중 한 명은 도서관이나 학술 데이터베이스 같은 전통적인 자료를 거의 찾지 않습니다. 쓰는 사람이 늘어난 것보다, 쓰는 방식이 어디로 기울고 있는지가 더 중요한 신호입니다.</p>
+
+ <h3>쓰고 싶지만, 걱정도 된다</h3>
+ <p>우리나라 학생들은 어떨까요. 한국직업능력연구원이 <button class="term" data-t="genai">생성형 AI</button>를 써 본 국내 대학생 726명에게 물었더니 76.4%가 AI를 활용하고 싶다고 답했습니다. 그런데 같은 보도에 따르면 60%가 넘는 학생이 AI가 문해력에 나쁜 영향을 줄까 걱정했습니다. 스스로 읽고 쓰는 힘이 약해질까 봐서요.</p>
+ <p>미국 MIT의 학생신문이 2025년에 한 조사도 비슷한 그림을 보여 줍니다. 46%가 AI를 매일 쓰는데, 90%가 AI 과의존을 걱정했습니다. 가장 많이 쓰는 학생들이 가장 많이 걱정하고 있는 셈입니다.</p>
+ <blockquote><p>학생들 스스로도 압니다. 편리함과 성장 사이에서 줄다리기를 하고 있다는 것을요.</p></blockquote>
+ <p>이 걱정은 근거 없는 막연한 불안이 아닙니다. 2부에서 보겠지만, AI로 글을 쓴 학생이 방금 쓴 자기 글을 기억하지 못했다는 실험도 있고, AI가 틀린 답을 내자 사람들이 따라 틀리면서도 자신감은 오히려 올라갔다는 연구도 있습니다. 걱정하는 학생들의 감각이 맞았던 겁니다.</p>
+
+ <h3>질문이 바뀌었다</h3>
+ <p>몇 해 전까지 대학가의 질문은 “AI를 써도 되나?”였습니다. 지금 그 질문은 거의 의미가 없어졌습니다. 이미 쓰고 있으니까요. 이제 물어야 할 것은 “어떻게 쓰고 있나?”입니다.</p>
+ <div class="scroll"><table>
+  <thead><tr><th></th><th>예전의 질문</th><th>지금의 질문</th></tr></thead>
+  <tbody>
+   <tr><th>출발점</th><td>써도 되나?</td><td>어떻게 쓰고 있나?</td></tr>
+   <tr><th>걱정의 초점</th><td>들키면 어쩌나</td><td>쓰고 나서 내게 남는 게 있나</td></tr>
+   <tr><th>판단하는 사람</th><td>학교와 교수</td><td>학교와 교수, 그리고 나 자신</td></tr>
+  </tbody>
+ </table></div>
+ <p>마지막 줄이 이 책에서 가장 하고 싶은 말입니다. 규칙은 학교와 교수가 정하지만, AI를 쓴 뒤 내 머리에 무엇이 남았는지는 나만 압니다. 같은 도구로 학생 A가 될지 학생 B가 될지는 결국 그 판단에서 갈립니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>대학생 대부분이 이미 AI를 쓰고 있으니, 이제 물어야 할 것은 쓰느냐가 아니라 어떻게 쓰고 무엇이 남느냐다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>지난주 내가 AI를 쓴 일을 떠올려 보면, 생각을 덜어 준 일과 생각을 대신한 일은 각각 무엇이었나?</li><li>AI로 끝낸 과제 가운데, 지금 누가 물어도 내 말로 설명할 수 있는 것은 몇 개인가?</li></ul></div>
+ <p class="src"><b>출처</b> HEPI (2026.03). Student Generative AI Survey 2026. 요약: The Decoder (2026.03.21). 아이뉴스24 (2026.09.16). AI 쓰는 대학생 늘자…학계 “과제·평가 방식 바꿔야” (한국직업능력연구원 조사, MIT AI 특별위원회 보고서 인용).</p>
+ <a class="next" href="#ch2">→ 2장에서는 같은 학교 안에서도 수업마다 다른 AI 규칙을 봅니다</a>
+</section>
+
+<section class="ch" id="ch2">
+ <p class="kicker">1부 AI와 함께 공부하는 캠퍼스 · 2장</p>
+ <h2>수업마다 규칙이 다르다</h2>
+ <p>월요일 1교시 수업에서는 AI로 자료를 정리해 오라는 과제가 나왔습니다. 같은 날 오후 수업의 교수는 이번 보고서에 AI를 쓰면 0점이라고 했습니다. 혼란스러울 만합니다. 하지만 이상한 일은 아닙니다. 지금 대학에서는 이것이 자연스러운 모습입니다.</p>
+
+ <h3>한 학교 안의 세 가지 선택지</h3>
+ <p>중앙대학교의 생성형 AI 가이드라인은 교수자가 수업마다 허용 범위를 고르도록 했습니다. 선택지는 세 가지입니다.</p>
+ <div class="flow three">
+  <div><b>① 사용 금지</b>이 수업에서는 생성형 AI를 쓰지 않습니다.</div>
+  <div><b>② 승인·표기 후 사용</b>교수자의 사전 승인을 받고, 사용 내역과 출처를 밝힙니다.</div>
+  <div><b>③ 자유 사용</b>자유롭게 활용할 수 있습니다. 그래도 검증과 책임은 내 몫입니다.</div>
+ </div>
+ <p>이런 방식을 택한 학교에서는 같은 날, 같은 건물에서 정반대의 규칙이 동시에 돌아갑니다. 수업의 목표가 다르기 때문입니다. 글쓰기 수업이라면 스스로 문장을 짓는 과정 자체가 배울 거리이니 AI를 막을 수 있습니다. 데이터 분석 수업이라면 AI를 잘 다루는 것이 오히려 목표일 수 있습니다. 규칙이 제각각인 건 학교가 무질서해서가 아니라, 수업마다 키우려는 힘이 달라서입니다.</p>
+ <p>세 번째 선택지에도 단서가 붙어 있다는 점을 놓치지 마세요. 마음대로 써도 되는 수업에서도 틀린 내용을 낸 책임은 학생에게 있습니다. AI가 지어낸 출처를 그대로 옮겨 적었다면, “AI가 그랬어요”는 변명이 되지 않습니다. 이 이야기는 3부에서 다시 합니다.</p>
+
+ <h3>첫 번째 습관: 과제 전에 규칙부터</h3>
+ <p>그래서 이 책이 권하는 첫 번째 습관은 아주 단순합니다. <strong>과제를 시작하기 전에 <button class="term" data-t="syllabus">강의계획서</button>와 교수자 안내부터 확인하는 것</strong>입니다. AI 창을 열기 전에, 그 수업이 세 가지 선택지 가운데 어디에 있는지 먼저 봅니다.</p>
+ <p>확인할 곳은 대개 네 군데입니다.</p>
+ <ul class="check">
+  <li>강의계획서의 평가 방법이나 수업 규칙 항목</li>
+  <li>첫 시간에 교수가 한 안내와 그때 받은 자료</li>
+  <li><button class="term" data-t="lms">학습관리시스템(LMS)</button>의 공지와 과제 설명</li>
+  <li>학교 전체의 생성형 AI 가이드라인</li>
+ </ul>
+ <p>네 군데가 서로 다를 때는 가장 구체적인 것이 우선이라고 생각하면 됩니다. 학교 가이드라인보다 강의계획서가, 강의계획서보다 이번 과제의 설명이 더 구체적입니다. 같은 수업 안에서도 과제마다 규칙이 다를 수 있습니다. 아이디어를 모을 때는 써도 되지만 본문은 직접 쓰라는 식으로요.</p>
+
+ <h3>애매하면 묻는다</h3>
+ <p>강의계획서에 AI 이야기가 아예 없거나, “적절히 활용”처럼 애매하게만 적혀 있을 때가 있습니다. 이럴 때 가장 위험한 건 혼자 넓게 해석하는 것입니다. 나중에 문제가 되면 “안 된다는 말은 없었다”는 설명은 힘이 약합니다. 가장 안전한 방법은 미리 묻는 것입니다.</p>
+ <div class="box scene"><b>교수님께 보내는 질문 예시</b>
+ <p style="margin:8px 0 0">“교수님, 이번 보고서에서 생성형 AI를 자료 요약과 문장 다듬기에 써도 되는지 여쭙고 싶습니다. 쓴다면 어떤 방식으로 밝히면 될까요?”</p></div>
+ <p>질문은 짧을수록 좋습니다. 무엇에 쓰고 싶은지를 구체적으로 적으면 교수도 답하기 쉽습니다. 이렇게 물어 두면 답을 받는 것만으로 끝나지 않습니다. 내가 규칙을 지키려 애썼다는 기록이 남습니다. 3부에서 다룰 억울한 상황에서 이 기록이 나를 지켜 줍니다.</p>
+ <p>써도 된다는 답을 받았다면, 무엇에 썼는지 밝히는 일이 남습니다. 많은 수업이 사용 내역을 적게 합니다. 어떤 문장으로 밝히면 되는지는 9장에서 두 문장짜리 예시로 정리합니다.</p>
+
+ <h3>교수 쪽에서 보면</h3>
+ <p>규칙을 정하는 교수들도 고민이 많습니다. 저는 교수님들을 위한 책 「초안은 AI가, 결정은 교수가」에서 수업 규칙을 어떻게 정할지 다뤘습니다. 그 고민의 중심에는 늘 같은 물음이 있습니다. 이 수업에서 학생이 꼭 스스로 해야 하는 일은 무엇인가. 학생 쪽에서 규칙을 읽을 때도 이 물음을 떠올리면 이해가 쉽습니다. 금지된 부분은 대개 그 수업이 나에게 길러 주려는 힘이 있는 자리입니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>AI 규칙은 학교가 아니라 수업마다, 때로는 과제마다 다르니, AI 창보다 강의계획서를 먼저 열고 애매하면 미리 묻는다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>이번 학기 내 수업들은 세 가지 선택지 가운데 각각 어디에 있나? 모르는 수업이 있다면 어디서 확인할 수 있나?</li><li>AI가 금지된 수업이 있다면, 그 수업이 나에게 길러 주려는 힘은 무엇일까?</li></ul></div>
+ <p class="src"><b>출처</b> 중앙대학교 생성형 AI 활용 가이드라인.</p>
+ <a class="next" href="#ch3">→ 2부 3장에서는 AI에 기댈 때 머릿속에서 일어나는 일을 봅니다</a>
+</section>
+
+<section class="ch" id="ch3">
+ <p class="kicker">2부 기대면 생기는 일 · 3장</p>
+ <h2>인지적 빚과 인지적 항복</h2>
+ <p>이삿짐을 나를 때 로봇이 대신 들어 주면 몸은 편합니다. 하지만 헬스장에서 로봇에게 바벨을 들게 하는 사람은 없습니다. 거기 간 이유가 근육이니까요. 공부는 이삿짐보다 헬스장에 가깝습니다. 결과물보다 그 결과물을 만드는 동안 내 머리에 생기는 변화가 목적입니다. 이 장은 그 변화를 AI에 넘겼을 때 무슨 일이 생기는지 보여 주는 연구 세 가지를 소개합니다.</p>
+
+ <h3>편하게 쓴 글은 머리에 남지 않는다</h3>
+ <p>2025년 6월, MIT 미디어랩 연구진이 한 실험 결과를 내놓았습니다. 참가자들에게 에세이를 쓰게 하면서, 한 집단은 AI로, 다른 집단은 스스로 쓰게 했습니다. 쓰는 동안 뇌의 활동을 살펴보니, AI로 쓴 집단의 뇌는 스스로 쓴 집단보다 덜 활성화되어 있었습니다.</p>
+ <p>더 눈에 띄는 결과는 그다음입니다. AI로 쓴 참가자 가운데 많은 사람이 방금 자기가 낸 글을 제대로 기억해 인용하지 못했습니다. 이름은 내 것인데, 내용은 내 머리에 없었던 겁니다.</p>
+ <p>연구진은 이것을 <button class="term" data-t="debt">인지적 빚</button>이라고 불렀습니다. 빚이라는 말이 정확합니다. 지금 당장은 시간과 노력을 아낀 것 같지만, 그 대가는 나중에 치릅니다. 시험장에서, 발표 자리에서, 혹은 그 내용을 바탕으로 다음 공부를 해야 할 때 비어 있는 머리로 갚아야 합니다.</p>
+ <blockquote><p>편하게 얻은 결과물은 내 머리에 남지 않습니다.</p></blockquote>
+
+ <h3>일을 맡기는 것과 판단을 넘기는 것</h3>
+ <p>2026년 1월에는 미국 와튼스쿨의 연구가 나왔습니다. 연구진은 1,372명을 대상으로 미리 등록한 실험 세 건을 했고, 문제를 푼 횟수는 모두 9,593번이었습니다. 문제는 직관적으로 떠오르는 답이 틀리기 쉬운 <button class="term" data-t="crt">추론 문제</button>였고, 참가자는 원하면 AI에게 물어볼 수 있었습니다. 그런데 연구진은 AI의 답이 맞을지 틀릴지를 몰래 조작해 두었습니다.</p>
+ <p>참가자들은 절반 넘는 문항에서 스스로 AI를 찾았습니다. 결과는 이렇게 갈렸습니다.</p>
+ <div class="nums">
+  <div><b>+25%p</b>AI가 맞을 때. AI 없이 풀 때보다 25%p 더 맞혔습니다.</div>
+  <div><b>−15%p</b>AI가 틀릴 때. AI 없이 풀 때보다 오히려 15%p 더 틀렸습니다.</div>
+  <div><b>↑</b>그런데 자신감은 올라갔습니다.</div>
+ </div>
+ <p>AI가 맞으면 나도 맞고, AI가 틀리면 나도 따라 틀립니다. 여기까지는 그럴 수 있다고 생각할 수 있습니다. 문제는 마지막 줄입니다. AI가 틀린 답을 줬을 때도 사람들은 더 자신 있어 했습니다. 틀렸다는 사실을 알아채지 못한 채로요.</p>
+ <p>연구진은 두 가지를 구분했습니다. <button class="term" data-t="offload">인지적 오프로딩</button>은 일을 맡기는 것입니다. 계산기에 계산을 맡기듯, 머리를 덜 써도 되는 일을 도구에 넘기는 거지요. <button class="term" data-t="surrender">인지적 항복</button>은 판단 자체를 넘기는 것입니다. 답이 맞는지 따져 보는 일까지 AI에게 맡기고, AI가 말하면 그대로 믿는 상태입니다.</p>
+ <div class="ba">
+  <div><span>인지적 오프로딩</span>일을 맡긴다. 자료 정리, 형식 맞추기처럼 손이 많이 가는 일을 넘기고, 판단은 내가 한다.</div>
+  <div><span>인지적 항복</span>판단을 넘긴다. 무엇이 맞는지, 무엇을 주장할지까지 AI가 정하고, 나는 따라간다.</div>
+ </div>
+ <p>같은 AI를 써도 어느 쪽이냐에 따라 결과가 정반대입니다. 무엇을 맡겨도 되고 무엇은 맡기면 안 되는지는 4부 7장에서 목록으로 정리합니다.</p>
+
+ <h3>초등학생에게서도 같은 일이</h3>
+ <p>국내 연구도 있습니다. 권은향, 최영인 두 연구자는 초등학교 6학년 10명에게 같은 학생이 검색엔진과 생성형 AI(뤼튼)로 각각 논설문을 쓰게 하고 두 글을 비교했습니다.</p>
+ <p>AI로 쓸 때 학생들은 자료를 덜 읽고 덜 소화했습니다. 자기 문장을 만드는 비율은 낮아지고, 표절률은 높아졌습니다. 눈여겨볼 점은 이 현상이 쓰기 실력과 상관없이 모두에게 나타났다는 것입니다. 글을 잘 쓰는 학생도, 서툰 학생도 AI 앞에서는 똑같이 덜 읽고 더 베꼈습니다.</p>
+ <p>대학생은 초등학생과 다르다고 생각할 수 있습니다. 하지만 1장에서 본 HEPI 조사를 떠올려 보세요. AI가 쓴 글을 그대로 내는 영국 대학생이 2년 만에 3%에서 12%로 늘었습니다. 나이가 많다고 이 끌림에서 자유로운 건 아닙니다.</p>
+
+ <h3>그래서 어떻게 하라는 걸까</h3>
+ <p>세 연구가 AI를 쓰지 말라고 말하는 건 아닙니다. 와튼 연구에서도 AI가 맞을 때는 정답률이 25%p 올랐습니다. 이 연구들이 보여 주는 건 순서와 역할의 문제입니다. 내가 먼저 생각하고 AI를 확인 도구로 쓰면 이득을 봅니다. AI가 먼저 답하고 내가 따라가면 빚이 쌓입니다.</p>
+ <div class="box scene"><b>기억할 한 문장</b>
+ <p style="margin:8px 0 0;font-family:'Gowun Batang',serif;font-size:19px">“AI가 대신 들어 준 무게만큼, 내 근육은 자라지 않는다.”</p>
+ <p style="margin:8px 0 0">무거운 짐은 로봇이 들어 줄 수 있어도, 근육은 내가 직접 들어야 생깁니다. 공부도 똑같습니다.</p></div>
+
+ <div class="box sum"><b>한 줄 요약</b>AI로 편하게 얻은 결과는 머리에 남지 않고, 판단까지 넘기면 AI가 틀릴 때 나도 따라 틀리면서 자신감만 높아지니, 일은 맡겨도 판단은 넘기지 않는다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>최근 AI로 끝낸 과제 하나를 떠올려 보자. 지금 그 내용을 친구에게 3분 동안 설명할 수 있나?</li><li>AI에게 넘긴 일 가운데, 사실은 내가 판단해야 했던 일은 없었나?</li></ul></div>
+ <p class="src"><b>출처</b> Kosmyna, N., et al. (2025). Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task. MIT Media Lab. arXiv:2506.08872. Shaw, S. D., &amp; Nave, G. (2026). Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender. The Wharton School Research Paper. SSRN 6097646. 권은향, 최영인 (2025). 생성형 인공지능과 검색엔진 활용이 초등학교 6학년의 쓰기에 미치는 영향 분석. 한국초등교육, 36(2), 107–137.</p>
+ <a class="next" href="#ch4">→ 4장에서는 답을 보고 나면 안다고 믿게 되는 착각을 봅니다</a>
+</section>
+
+<section class="ch" id="ch4">
+ <p class="kicker">2부 기대면 생기는 일 · 4장</p>
+ <h2>아는 것 같은 착각</h2>
+ <p>시험 전날 AI에게 어려운 개념을 물었습니다. 설명이 술술 읽히고, 고개가 끄덕여집니다. “아, 이제 알겠다.” 그런데 다음 날 시험지 앞에서 첫 줄이 써지지 않습니다. 분명 어제는 알았는데 말이지요.</p>
+ <p>이 장은 그 “분명히 알았는데”의 정체를 다룹니다. 3장의 와튼 연구에서 AI가 틀렸을 때도 자신감이 올라갔던 것을 기억하시나요? 그 현상은 실험실 밖에서도 나타납니다.</p>
+
+ <h3>답을 보면, 안다고 믿는다</h3>
+ <p>MIT의 AI 특별위원회는 2026년 보고서에서 이렇게 짚었습니다. 어려울 때마다 AI에서 답을 찾으면 스스로 생각하는 과정이 줄고, 자기가 실제로 이해한 정도를 부풀려 생각하게 될 수 있다는 것입니다.</p>
+ <p>잘 정리된 설명을 읽는 것과 그 내용을 내가 아는 것은 다른 일입니다. 매끄러운 설명은 읽기 쉽고, 읽기 쉬우면 이해했다고 느끼기 쉽습니다. 하지만 그 느낌은 설명이 잘 쓰였다는 신호이지, 내 머리에 들어왔다는 신호가 아닙니다.</p>
+
+ <h3>성적은 꼴찌, 자신감은 1등</h3>
+ <p>HEPI 2026 보고서에는 영국 퀸메리 런던대학교 의과대학의 사례가 실려 있습니다. 임상 실습에서 사람의 피드백 없이 AI만 쓴 학생들이 가장 낮은 성과를 냈습니다. 그런데 자신감은 가장 높았습니다.</p>
+ <p>의대의 임상 실습이라는 점을 생각해 보면 이 결과가 더 무겁게 다가옵니다. 자신감이 실력보다 앞서는 일이 환자 앞에서 일어난다면 어떨까요. 전공이 무엇이든 마찬가지입니다. 실력과 자신감 사이의 간격이 클수록, 그 간격을 메우는 비용은 나중에 더 크게 돌아옵니다.</p>
+ <div class="ba">
+  <div><span>이런 상태</span>“이해한 것 같다.” 설명을 읽으면 고개가 끄덕여진다.</div>
+  <div><span>이게 진짜</span>“설명할 수 있다.” 책을 덮고 내 말로 처음부터 말할 수 있다.</div>
+ </div>
+ <p>두 상태는 전혀 다릅니다. 그리고 AI는 첫 번째 상태를 아주 쉽게, 아주 빨리 만들어 줍니다.</p>
+
+ <h3>착각을 깨는 가장 쉬운 방법</h3>
+ <p>방법은 단순합니다. AI의 설명을 읽은 뒤 창을 닫고, 방금 배운 것을 내 말로 설명해 봅니다. 소리 내어 말해도 되고, 빈 종이에 적어도 됩니다. 막히는 곳이 나오면 그곳이 아직 내 것이 아닌 부분입니다.</p>
+ <p>이때 AI를 다시 쓰는 것도 좋습니다. 다만 역할을 바꿔서요. 답을 달라고 하는 대신 내 설명을 들려주고 틀린 곳을 짚어 달라고 하거나, 퀴즈를 내 달라고 하고 내가 먼저 답하는 식입니다. 꺼내 보는 연습이 기억을 단단하게 만듭니다. 이런 질문법은 4부 8장에서 바로 쓸 수 있는 문장으로 정리합니다.</p>
+
+ <h3>셀프 체크: 나는 괜찮을까</h3>
+ <p>아래 다섯 문장 가운데 나에게 해당하는 것이 몇 개인지 세어 보세요.</p>
+ <ul class="check">
+  <li>과제를 받으면 생각하기 전에 AI 창부터 연다.</li>
+  <li>AI 답을 읽으면 이해한 것 같은데, 막상 설명은 못 한다.</li>
+  <li>AI 없이는 첫 문장을 시작하기 어렵다.</li>
+  <li>AI가 알려 준 출처를 직접 열어 본 적이 거의 없다.</li>
+  <li>내 의견을 정해야 할 때도 AI에게 먼저 묻는다.</li>
+ </ul>
+ <p>세 개 이상이라면 사용 습관을 한번 돌아볼 때입니다. 이 목록은 진단 도구가 아니라 스스로 돌아보기 위한 질문입니다. 점수가 높다고 문제가 있는 사람이라는 뜻은 아닙니다. 습관은 바꿀 수 있고, 바꾸는 방법이 이 책의 4부입니다. 같은 목록을 부록에 카드로도 넣어 둘 예정입니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>AI의 매끄러운 설명은 이해했다는 느낌을 쉽게 만들지만, 진짜 이해는 창을 닫고 내 말로 설명할 수 있을 때 확인된다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>셀프 체크에서 나는 몇 개였나? 가장 먼저 바꾸고 싶은 한 가지는 무엇인가?</li><li>오늘 공부한 것 하나를 골라, 창을 닫고 2분 동안 설명해 보자. 어디서 막혔나?</li></ul></div>
+ <p class="src"><b>출처</b> 아이뉴스24 (2026.09.16). AI 쓰는 대학생 늘자…학계 “과제·평가 방식 바꿔야” (MIT AI 특별위원회 보고서 인용). The Decoder (2026.03.21). 퀸메리 런던대 사례(HEPI 2026 보고서 수록).</p>
+ <a class="next" href="#ch5">→ 3부 5장에서는 한순간에 선을 넘게 되는 일들을 봅니다</a>
+</section>
+
+<section class="ch" id="ch5">
+ <p class="kicker">3부 선을 넘는 순간 · 5장</p>
+ <h2>부정행위와 그럴듯한 오류</h2>
+ <p>2부가 나도 모르게 조금씩 잃는 것에 관한 이야기였다면, 3부는 한순간에 잃는 것에 관한 이야기입니다. 한 번의 클릭이 부정행위가 되고, 확인하지 않은 한 줄이 내 이름으로 남습니다. 먼저 실제로 일어난 일들부터 보겠습니다.</p>
+
+ <h3>시험 중에 열린 채팅방</h3>
+ <p>2025년 가을, 고려대학교의 한 교수는 시험 도중 학생들 사이에 실시간 채팅방이 돌고 있다는 사실을 알게 됐습니다. 앞서 연세대학교에서도 생성형 AI를 이용한 집단 부정행위가 드러난 뒤였습니다. 방송과 신문은 “연대 이어 고대도”라는 제목을 달았습니다.</p>
+ <p>이 사건들이 보여 주는 건 몇몇 학생의 일탈이 아닙니다. 강의실이 이미 감독만으로는 막을 수 없는 상황에 들어섰다는 점입니다. 그리고 그 결과로 무엇이 바뀌는지는 학생들이 가장 먼저 겪습니다. 시험 방식이 바뀌고, 과제가 바뀌고, 성실하게 공부한 학생까지 의심의 눈길을 받게 됩니다.</p>
+
+ <h3>커닝이 안경 속으로</h3>
+ <p>2026년에는 부정행위가 아예 몸에 쓰는 기기로 들어왔습니다. 카메라와 AI가 달린 스마트안경입니다.</p>
+ <div class="scroll"><table>
+  <thead><tr><th>때</th><th>어디서</th><th>무슨 일이 있었나</th></tr></thead>
+  <tbody>
+   <tr><td>2026년 5월</td><td>국가기술자격시험(소방설비기사 등)</td><td>AI 안경 부정행위 적발. 광주지검이 약식기소해 AI 안경 부정행위의 첫 사법처리가 됨</td></tr>
+   <tr><td>2026년 10월 3일</td><td>서울시립대 수리논술</td><td>지원 학과는 경쟁률 24 대 1의 인공지능학과. 즉시 퇴실과 3년 응시 제한, 이후 업무방해 혐의로 경찰 고소</td></tr>
+   <tr><td>2026년 10월 10일</td><td>연세대 수학 논술</td><td>안경 검사가 끝난 뒤 시험 중에 스마트안경으로 바꿔 씀. 불합격 처리, 2028학년도 수시 응시 자격 박탈</td></tr>
+  </tbody>
+ </table></div>
+ <p>교육부는 2026년 10월 29일 대응 계획을 내놓았습니다. 핵심은 쓰기만 해도, 갖고만 있어도 부정행위로 본다는 것입니다.</p>
+ <div class="flow three">
+  <div><b>착용·소지</b>시험 중에 쓰면 그 시험은 무효이고 다음 해 응시 자격도 잃습니다. 가지고만 있어도 시험이 무효가 됩니다.</div>
+  <div><b>처벌</b>공무집행방해나 업무방해로 고발하고 수사를 의뢰합니다. 응시 정지 기간은 1년에서 3년으로 늘리는 방안을 추진하고, 대학별 고사에도 따르도록 권고했습니다.</div>
+  <div><b>현장</b>전국 1,312개 수능 시험장마다 전담 인력을 1명씩 두고, 교육청과 평가원 상황실을 잇고, 전파탐지기 보급도 검토합니다.</div>
+ </div>
+ <p>미국의 SAT도 2026년 3월부터 시험 중 스마트안경 착용을 금지했습니다. 입시와 국가시험에서 시작된 이 흐름이 대학 강의실의 시험으로 오는 것은 시간문제입니다. 서울시립대 사건에서 지원 학과가 하필 인공지능학과였다는 점은 씁쓸하게 남습니다. AI를 공부하겠다는 사람이 AI로 시험을 속이려 한 셈이니까요.</p>
+
+ <h3>AI는 그럴듯하게 틀린다</h3>
+ <p>선을 넘는 방법은 속이는 것만이 아닙니다. 확인하지 않는 것도 선을 넘는 일이 될 수 있습니다. 2023년 6월, 미국 뉴욕 연방법원에서 있었던 일입니다.</p>
+ <div class="box scene"><b>Mata v. Avianca 사건</b>
+ <p style="margin:8px 0 0">한 변호사가 ChatGPT가 찾아 준 판례를 법원에 낸 서류에 그대로 인용했습니다. 그런데 그 판례들은 존재하지 않았습니다. 변호사가 “진짜 있는 판례냐”고 되묻자 ChatGPT는 “실제로 존재한다”고 답했습니다. 법원은 벌금 5,000달러를 물렸고, 변호사는 공개적으로 망신을 당했습니다.</p></div>
+ <p>이 사건에서 눈여겨볼 점은 법원이 무엇을 문제 삼았느냐입니다. 법원은 AI를 쓴 것 자체가 아니라, 정확한지 확인할 책임을 저버린 것을 문제 삼았습니다.</p>
+ <p>AI가 없는 내용을 사실처럼 지어내는 것을 흔히 <button class="term" data-t="halluc">환각</button>이라고 부릅니다. 무서운 건 그 오류가 아주 그럴듯하다는 점입니다. 존재하지 않는 논문에도 저자, 연도, 학술지 이름, 쪽수가 다 붙어 나옵니다. 그리고 “정말이냐”고 물으면 자신 있게 “그렇다”고 답하기도 합니다. AI에게 AI의 답을 확인받는 것은 확인이 아닙니다.</p>
+ <blockquote><p>과제도 똑같습니다. 제출하는 순간, 책임은 나에게 있습니다.</p></blockquote>
+ <p>2장에서 AI를 자유롭게 써도 되는 수업에서도 검증과 책임은 학생 몫이라고 했던 이유가 여기 있습니다. 그럴듯한 오류를 걸러 내는 세 번의 확인은 4부 9장에서 다룹니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>AI를 이용한 부정행위는 이제 형사 처벌과 응시 자격 박탈까지 이어지고, AI가 지어낸 오류를 확인 없이 내면 그 책임도 고스란히 내 것이 된다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>지난 과제에서 AI가 알려 준 출처나 숫자 가운데, 내가 원문을 직접 확인한 것은 몇 개였나?</li><li>시험 규칙이 애매할 때, 나는 누구에게 무엇을 물어볼 수 있나?</li></ul></div>
+ <p class="src"><b>출처</b> YTN 지금이뉴스 (2025). 명문대생 맞나… 연대 이어 고대도 ‘집단 챗GPT 부정행위’ 적발. MBC, 매일경제 (2025) 관련 보도. 세계일보 (2026.07.13). ‘AI 안경’ 부정행위 첫 사법처리. MBC (2026.10.13). 인공지능 공부하겠다더니‥입시에서부터 AI안경 쓰고 부정행위. 신아일보 (2026.11.05). 시립대, AI 안경 부정행위 수험생 ‘업무방해’ 고소. 한국경제 (2026.10.29). 수능 스마트안경 부정행위 형사고발…응시 정지 1→3년 추진. 대한민국 정책브리핑. 스마트 안경, 착용만 해도 부정행위일까? Inside Higher Ed (2026.02.02). College Board prohibits wearing smart glasses during SAT. LawSites (2023.06.22), ABA Litigation News (2023). Mata v. Avianca, Inc., S.D.N.Y.</p>
+ <a class="next" href="#ch6">→ 6장에서는 반대로, 직접 쓰고도 의심받는 상황을 봅니다</a>
+</section>
+
+<section class="ch" id="ch6">
+ <p class="kicker">3부 선을 넘는 순간 · 6장</p>
+ <h2>억울하지 않으려면</h2>
+ <p>5장이 선을 넘은 사람들의 이야기였다면, 이 장은 선을 넘지 않았는데도 의심받는 사람들의 이야기입니다. 과제를 직접 썼는데 AI로 썼다는 판정을 받는 일이 실제로 일어나고 있습니다.</p>
+
+ <h3>“과제 직접 썼는데, AI 시켰다고?”</h3>
+ <p>2025년 연합뉴스TV는 이런 제목으로 <button class="term" data-t="detector">AI 탐지기</button>의 오류 때문에 억울함을 호소하는 학생들을 보도했습니다. 직접 쓴 과제가 AI 작성으로 의심받은 경우입니다. 미국에서는 이런 일에 대비해 과제를 쓰는 과정 전체를 영상으로 남기는 학생들까지 생겼습니다.</p>
+ <p>탐지기가 이런 결과를 내놓았다고 해 봅시다.</p>
+ <div class="box scene" style="text-align:center"><b>AI 작성 가능성</b>
+ <p style="margin:6px 0 0;font-family:'Gowun Batang',serif;font-size:48px;line-height:1.1;color:var(--acc)">58%</p></div>
+ <p>이 숫자를 믿고 누군가를 부정행위자로 판정할 수 있을까요? 58%는 AI가 썼다는 뜻일까요, 아니면 반반에 가깝다는 뜻일까요? 탐지기가 보여 주는 숫자는 근거가 아니라 확률입니다. 탐지기는 문장의 패턴을 보고 AI가 썼을 법한 정도를 추정할 뿐, 누가 썼는지를 알아내지는 못합니다. 그러니 직접 쓴 글에도 높은 숫자가 나올 수 있습니다.</p>
+
+ <h3>과정을 남기면 나를 지킬 수 있다</h3>
+ <p>그렇다면 어떻게 나를 지킬까요. 답은 결과물이 아니라 과정에 있습니다. 내가 어떻게 썼는지를 보여 줄 수 있으면, 탐지기의 숫자보다 훨씬 강한 근거가 됩니다. 남겨 둘 것은 네 가지입니다.</p>
+ <div class="layers">
+  <div><b>버전 기록: 작성 과정이 곧 증거</b>구글 문서, 한글, 워드의 <button class="term" data-t="version">버전 기록</button>으로 언제, 어떻게 썼는지 보여 줄 수 있습니다. 한 번에 통째로 붙여 넣은 글과 며칠에 걸쳐 고쳐 간 글은 기록에서 확연히 다릅니다.</div>
+  <div><b>초안과 메모: 생각의 흔적을 버리지 말 것</b>개요, 손글씨 메모, 중간 초안을 날짜와 함께 보관합니다. 휴대전화로 찍은 메모 사진도 좋습니다.</div>
+  <div><b>AI 대화 기록: 썼다면 숨기지 말고 저장</b>AI를 쓸 수 있는 수업에서 AI를 썼다면, 무엇을 물었고 무엇을 받아들였는지 보여 줄 수 있게 남겨 둡니다. 숨기면 의심이 되고, 보여 주면 근거가 됩니다.</div>
+  <div><b>설명하는 힘: 가장 강력한 알리바이</b>내 과제의 논리와 근거를 말로 설명할 수 있다면, 그것이 내가 썼다는 가장 확실한 증거입니다.</div>
+ </div>
+ <p>마지막 항목이 특히 중요합니다. 4장에서 “이해한 것 같다”와 “설명할 수 있다”는 다르다고 했지요. 설명할 수 있는 힘은 공부가 됐다는 증거이면서, 동시에 억울한 의심에서 나를 지키는 증거이기도 합니다. 공부를 제대로 하는 것과 나를 지키는 것이 같은 일인 셈입니다.</p>
+
+ <h3>의심을 받았다면</h3>
+ <p>그래도 의심을 받았다면, 당황해서 감정적으로 반박하기보다 남겨 둔 기록을 차분하게 정리해 보여 주는 편이 낫습니다. 버전 기록, 초안, 메모를 날짜순으로 모으고, 과제의 내용을 직접 설명할 기회를 요청합니다. 2장에서 말한 것처럼 AI 사용에 대해 미리 교수에게 물어 둔 기록이 있다면 그것도 함께 보여 줍니다.</p>
+ <p>반대로 하지 말아야 할 일도 있습니다. 탐지기를 피하려고 AI가 쓴 글을 다른 도구로 돌려 사람이 쓴 것처럼 바꾸는 방법이 돌아다니기도 합니다. 그건 나를 지키는 일이 아니라 속이는 일이고, 5장에서 본 선을 넘는 일입니다. 나를 지키는 가장 확실한 방법은 숨길 것이 없게 쓰는 것입니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>탐지기의 숫자는 증거가 아니라 확률이니, 버전 기록과 초안과 AI 대화 기록을 남기고 내 과제를 내 말로 설명할 수 있게 공부하는 것이 억울함을 피하는 길이다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>지금 쓰고 있는 과제를 누가 의심한다면, 내가 바로 보여 줄 수 있는 기록은 무엇인가?</li><li>내가 주로 쓰는 문서 프로그램에서 버전 기록은 어디서 볼 수 있나?</li></ul></div>
+ <p class="src"><b>출처</b> 연합뉴스TV (2025). 과제 직접 썼는데, AI 시켰다고?… 표절 탐지 오류로 ‘억울’. 한경비즈니스 (2025.05). 미국 대학생들의 과제 작성 과정 녹화 사례.</p>
+ <a class="next" href="#ch7">→ 4부 7장에서는 무엇을 맡기고 무엇을 지킬지 가릅니다</a>
+</section>
+
+<section class="ch" id="ch7">
+ <p class="kicker">4부 나를 키우는 습관 · 7장</p>
+ <h2>맡길 일과 맡기면 안 되는 일</h2>
+ <p>2부와 3부에서 AI에 기대거나 선을 넘을 때 생기는 일을 봤습니다. 이제 그 반대편, AI를 써서 오히려 더 자라는 방법으로 넘어갑니다. 4부의 네 장은 오늘부터 바로 바꿀 수 있는 습관들입니다. 그 출발점은 무엇을 맡기고 무엇을 지킬지 가르는 일입니다.</p>
+
+ <h3>손은 빌려도, 머리는 빌려주지 않는다</h3>
+ <p>3장에서 와튼 연구진이 나눈 두 가지를 떠올려 보세요. 일을 맡기는 <button class="term" data-t="offload">인지적 오프로딩</button>과, 판단을 넘기는 <button class="term" data-t="surrender">인지적 항복</button>입니다. 이 구분을 공부에 옮기면 이런 목록이 됩니다.</p>
+ <div class="ba">
+  <div><span>맡겨도 되는 일</span>자료 정리, 형식 맞추기<br>맞춤법과 문장 다듬기<br>어려운 개념을 쉽게 다시 설명 듣기<br>복습용 퀴즈와 연습문제 만들기</div>
+  <div><span>맡기면 안 되는 일</span>과제의 주장과 결론 정하기<br>핵심 내용을 직접 쓰는 일<br>사실과 출처가 맞는지 판단하기<br>시험과 평가의 답안 작성</div>
+ </div>
+ <p>왼쪽은 손이 많이 가지만 내 생각을 바꾸지는 않는 일입니다. 오른쪽은 바로 그 생각이 일의 전부인 일입니다. 과제의 주장을 AI가 정하면 그건 더 이상 내 과제가 아닙니다. 사실이 맞는지 판단하는 일을 AI에 맡기면, 5장에서 본 변호사처럼 AI의 오류를 내 이름으로 내게 됩니다.</p>
+ <blockquote><p>손은 빌려도, 머리는 빌려주지 않습니다.</p></blockquote>
+
+ <h3>목록보다 앞서는 두 가지</h3>
+ <p>이 목록은 출발점일 뿐, 모든 수업에 그대로 들어맞지는 않습니다. 두 가지를 먼저 따져야 합니다.</p>
+ <p>첫째는 수업 규칙입니다. 2장에서 봤듯이 수업마다 허용 범위가 다릅니다. 글쓰기 수업이라면 문장 다듬기조차 직접 해야 할 수 있습니다. 왼쪽 목록에 있다고 해서 모든 수업에서 허용되는 건 아닙니다.</p>
+ <p>둘째는 그 수업이 길러 주려는 힘입니다. 애매할 때는 이렇게 물어보면 됩니다. “이 일을 AI가 하면, 이 수업이 나에게 길러 주려는 힘이 줄어드는가?” 통계 수업에서 그래프 모양을 다듬는 일은 맡겨도 되지만, 그래프를 해석하는 일은 내 몫입니다. 외국어 수업에서 번역을 AI에 맡기면 수업의 목적 자체를 넘기는 셈입니다.</p>
+
+ <h3>순서를 바꾸면 도구가 바뀐다</h3>
+ <p>무엇을 맡길지만큼 중요한 것이 언제 AI를 여느냐입니다. 같은 AI도 먼저 열면 대신 생각해 주는 도구가 되고, 나중에 열면 더 깊이 생각하게 하는 도구가 됩니다. 권하는 순서는 세 단계입니다.</p>
+ <div class="flow three">
+  <div class="me"><b>1. 혼자 먼저</b>10분이라도 내 생각, 개요, 초안을 먼저 적습니다. 빈 화면을 AI에게 넘기지 않습니다.</div>
+  <div><b>2. AI와 대화</b>내 초안을 보여 주고 빈틈, 반론, 더 좋은 예시를 묻습니다. 정답이 아니라 피드백을 받습니다.</div>
+  <div class="me"><b>3. 다시 내 손으로</b>받아들일 것만 골라 내 언어로 고쳐 쓰고, 왜 고쳤는지 설명할 수 있게 합니다.</div>
+ </div>
+ <p>첫 단계와 마지막 단계가 내 몫이라는 점이 핵심입니다. AI는 가운데에만 있습니다. 4장의 셀프 체크에서 “과제를 받으면 생각하기 전에 AI 창부터 연다”에 해당했다면, 이 순서 하나만 바꿔도 많은 것이 달라집니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>손이 가는 일은 맡기고 생각이 전부인 일은 지키되, 수업 규칙과 수업이 길러 주려는 힘을 먼저 따지고, AI는 내 초안 다음에 연다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>지금 하고 있는 과제에서 맡겨도 되는 일과 맡기면 안 되는 일을 하나씩 적어 보자.</li><li>다음 과제에서 AI를 열기 전에 10분 동안 혼자 적어 볼 것은 무엇인가?</li></ul></div>
+ <a class="next" href="#ch8">→ 8장에서는 AI를 정답 기계가 아니라 튜터로 쓰는 질문법을 봅니다</a>
+</section>
+
+<section class="ch" id="ch8">
+ <p class="kicker">4부 나를 키우는 습관 · 8장</p>
+ <h2>튜터로 쓰는 질문법</h2>
+ <p>좋은 과외 선생님은 답을 바로 알려 주지 않습니다. 힌트를 주고, 학생이 설명해 보게 하고, 틀린 곳을 짚어 주고, 확인 문제를 냅니다. AI도 그렇게 쓸 수 있습니다. 차이는 내가 무엇을 묻느냐에서 생깁니다.</p>
+
+ <h3>바로 쓸 수 있는 네 가지 질문</h3>
+ <p>아래 네 문장은 그대로 복사해 써도 됩니다. 각각 다른 공부의 힘을 길러 줍니다.</p>
+ <div class="prompt"><b>답 대신 질문</b><p>“바로 답을 알려 주지 말고, 내가 스스로 풀 수 있게 질문으로 이끌어 줘.”</p><span>생각하는 과정을 내가 직접 밟습니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="prompt"><b>설명 검증</b><p>“내가 이해한 내용을 설명해 볼게. 틀리거나 빠진 부분을 짚어 줘.”</p><span>설명할 수 있어야 진짜 아는 것입니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="prompt"><b>복습 퀴즈</b><p>“오늘 배운 내용으로 퀴즈 5문제를 내 줘. 정답은 내가 답한 뒤에 알려 줘.”</p><span>꺼내 보는 연습이 기억을 단단하게 만듭니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="prompt"><b>반론 요청</b><p>“내 주장의 약점과 반대 논리를 3가지 찾아 줘.”</p><span>비판적 사고의 스파링 파트너가 됩니다.</span><button class="copy" type="button">복사</button></div>
+
+ <h3>네 질문이 공통으로 하는 일</h3>
+ <p>네 질문은 모두 AI가 할 일을 줄이고 내가 할 일을 늘립니다. 답을 바로 받는 대신 내가 풀고, 설명을 듣는 대신 내가 설명하고, 정답을 먼저 보는 대신 내가 먼저 답합니다. 4장에서 말한 착각, 곧 “읽으니 알 것 같다”는 느낌이 끼어들 틈이 줄어듭니다.</p>
+ <p>반론 요청은 조금 다릅니다. 내 생각을 AI가 대신 만들어 주는 게 아니라, 이미 있는 내 생각을 두들겨 보게 합니다. 반론을 받은 뒤 그 반론에 어떻게 답할지는 다시 내 몫입니다. 7장의 세 단계 가운데 두 번째 단계에서 특히 쓸모가 큽니다.</p>
+ <p>어떤 수업에서는 이런 대화 자체를 AI 사용으로 볼 수 있습니다. 허용 범위는 늘 2장의 순서대로 먼저 확인하세요.</p>
+
+ <h3>학습 모드라는 지름길</h3>
+ <p>주요 AI 서비스들은 이런 원리를 아예 기능으로 넣어 두기도 했습니다. ChatGPT의 Study Mode, Claude의 Learning Mode, Gemini의 Guided Learning 같은 <button class="term" data-t="studymode">학습 모드</button>입니다. 바로 답을 주기보다 질문으로 이끌고 이해를 확인하는 쪽으로 대화합니다.</p>
+ <p>이름과 위치는 서비스마다 다르고 자주 바뀝니다. 메뉴에서 찾기 어렵다면 위의 첫 번째 질문을 대화 맨 앞에 붙이는 것만으로도 비슷한 효과를 낼 수 있습니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>AI에게 답을 달라고 하는 대신 질문으로 이끌게 하고, 내 설명을 검증하게 하고, 퀴즈와 반론을 받으면 AI는 정답 기계에서 튜터로 바뀐다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>네 질문 가운데 이번 주에 한 번 써 볼 것은 무엇인가? 어느 과목에서 써 볼까?</li><li>내가 자주 쓰는 AI에도 학습 모드가 있는지 찾아보자.</li></ul></div>
+ <a class="next" href="#ch9">→ 9장에서는 AI의 답을 믿기 전에 확인하고, 썼다면 밝히는 법을 봅니다</a>
+</section>
+
+<section class="ch" id="ch9">
+ <p class="kicker">4부 나를 키우는 습관 · 9장</p>
+ <h2>세 번 확인하고, 두 문장으로 밝히기</h2>
+ <p>5장에서 AI가 지어낸 판례 때문에 벌금을 문 변호사를 봤습니다. 그 변호사에게 필요했던 건 대단한 기술이 아니었습니다. 판례 원문을 한 번 열어 보는 일이었습니다. 이 장은 그 확인을 습관으로 만드는 법과, AI를 썼을 때 그 사실을 밝히는 법을 다룹니다.</p>
+
+ <h3>믿기 전에, 세 번 확인한다</h3>
+ <div class="layers">
+  <div><b>1. 원문: 출처를 직접 열어 본다</b>AI가 알려 준 논문, 기사, 링크가 실제로 있는지, 내용이 맞는지 원문에서 확인합니다. 제목만 맞고 내용은 다른 경우도 많습니다.</div>
+  <div><b>2. 교차: 다른 자료와 맞춰 본다</b>교재, 강의 자료, 공신력 있는 기관의 자료와 비교합니다. 답 하나만 믿지 않습니다.</div>
+  <div><b>3. 디테일: 숫자, 인용, 이름은 한 번 더</b>그럴듯한 오류는 숫자, 인용문, 고유명사 같은 디테일에 숨어 있기 쉽습니다. 연도 하나, 쪽수 하나가 틀리는 일이 흔합니다.</div>
+ </div>
+ <p>세 단계 가운데 가장 많이 건너뛰는 것이 첫 번째입니다. 4장의 셀프 체크에 “AI가 알려 준 출처를 직접 열어 본 적이 거의 없다”는 문항이 있었던 이유입니다. AI에게 “이 출처 진짜야?”라고 묻는 건 확인이 아닙니다. 5장의 변호사도 그렇게 물었고, AI는 진짜라고 답했습니다.</p>
+ <blockquote><p>검증하지 않은 AI 답변은 아직 내 지식이 아닙니다.</p></blockquote>
+
+ <h3>썼다면, 두 문장으로 밝힌다</h3>
+ <p>AI를 써도 되는 수업이라도 썼다는 사실은 밝히는 것이 좋습니다. 2장에서 본 중앙대 가이드라인의 두 번째 선택지처럼, 사용 내역을 밝히는 것 자체가 규칙인 수업도 많습니다. 길게 쓸 필요는 없습니다. 두 문장이면 충분합니다.</p>
+ <div class="prompt"><b>과제용 사용 표기 예시</b><p>“이 과제는 [AI 도구와 버전]을 [활용 목적, 예: 자료 요약, 문장 다듬기]에 활용했습니다. 결과는 제가 직접 검토하고 수정했으며, 내용에 대한 모든 책임은 저에게 있습니다.”</p><span>대괄호 안만 내 상황에 맞게 바꿉니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="ba">
+  <div><span>첫 문장</span>어디에, 무엇을 위해 AI를 썼는가.</div>
+  <div><span>둘째 문장</span>검토는 내가 했고, 책임도 내가 진다.</div>
+ </div>
+ <p>이 예시는 학술지 출판사 엘스비어가 논문 저자에게 요구하는 <button class="term" data-t="disclose">AI 사용 공개</button> 문구를 과제용으로 바꾼 것입니다. 연구자들도 같은 방식으로 밝힌다는 뜻입니다. 표기 방식은 수업 규칙과 교수자 안내를 따르세요. 정해진 양식이 있다면 그쪽이 우선입니다.</p>
+ <p>두 번째 문장은 형식적인 인사말이 아닙니다. 세 번 확인을 실제로 했을 때만 쓸 수 있는 문장입니다. 그리고 6장에서 말한 것처럼, 이렇게 밝혀 두는 것이 억울한 의심에서 나를 지키는 기록이 되기도 합니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>AI의 답은 원문, 교차, 디테일 세 번 확인한 뒤에야 내 지식이 되고, 썼다면 어디에 썼는지와 책임은 내게 있다는 두 문장으로 밝힌다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>최근 과제의 참고문헌 가운데 하나를 골라 원문을 직접 열어 보자. 내용이 내가 쓴 것과 맞나?</li><li>이번 학기 내 수업들은 AI 사용을 어떤 형식으로 밝히라고 하나?</li></ul></div>
+ <p class="src"><b>출처</b> Elsevier. Generative AI policies for journals.</p>
+ <a class="next" href="#ch10">→ 10장에서는 지금까지의 습관을 수업 전, 수업 중, 복습, 과제, 시험의 루틴으로 묶습니다</a>
+</section>
+
+<section class="ch" id="ch10">
+ <p class="kicker">4부 나를 키우는 습관 · 10장</p>
+ <h2>수업 전·중·복습·과제·시험 루틴</h2>
+ <p>습관은 따로따로 외우면 잘 지켜지지 않습니다. 대학생의 한 주는 수업 전, 수업 중, 복습, 과제, 시험으로 돌아갑니다. 이 장은 앞에서 다룬 습관들을 그 흐름에 맞춰 하나의 루틴으로 묶습니다.</p>
+
+ <div class="scroll"><table>
+  <thead><tr><th>때</th><th>무엇을 하나</th><th>왜</th></tr></thead>
+  <tbody>
+   <tr><th>수업 전</th><td>낯선 용어와 배경을 AI로 가볍게 예습한다</td><td>질문거리를 들고 강의실에 간다</td></tr>
+   <tr><th>수업 중</th><td>AI는 잠시 내려놓고, 듣고 적고 질문한다</td><td>내 머리로 받아들이는 시간이다</td></tr>
+   <tr><th>복습</th><td>AI에게 퀴즈를 받고, 내 말로 설명해 본다</td><td>틀린 부분만 다시 공부한다</td></tr>
+   <tr><th>과제</th><td>규칙 확인 → 직접 초안 → AI 피드백 → 검증 → 사용 표기</td><td>과정은 기록으로 남긴다</td></tr>
+   <tr><th>시험</th><td>평가 규칙을 지킨다. 허용되지 않은 도구는 쓰지 않는다</td><td>한 번의 선택이 기록으로 남는다</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>수업 전과 수업 중</h3>
+ <p>수업 전 예습은 AI가 가장 편하게 도와줄 수 있는 자리입니다. 다음 주 강의계획서에 적힌 주제를 넣고 낯선 용어를 쉽게 설명해 달라고 하면 됩니다. 다만 목표는 다 알고 가는 것이 아니라 질문거리를 만드는 것입니다. “이 부분은 왜 이렇지?” 하는 물음 하나를 들고 가면 같은 수업이 다르게 들립니다.</p>
+ <p>수업 중에는 AI를 잠시 내려놓습니다. 강의를 들으면서 동시에 AI 창에 묻다 보면, 듣는 것도 묻는 것도 반쯤만 하게 됩니다. 이 시간은 내 머리로 받아들이는 시간입니다. 궁금한 게 생기면 AI 대신 교수에게 묻는 편이 좋습니다. 그 질문은 수업의 맥락을 아는 사람에게서 가장 좋은 답을 받습니다.</p>
+
+ <h3>복습과 과제</h3>
+ <p>복습에서는 8장의 복습 퀴즈와 설명 검증 질문을 씁니다. 퀴즈에서 틀린 부분만 골라 다시 공부하면 시간도 아낍니다. 이해한 것 같은 부분이 아니라 설명하지 못하는 부분에 시간을 씁니다.</p>
+ <p>과제는 4부 전체가 한 줄로 이어지는 자리입니다.</p>
+ <div class="flow">
+  <div><b>규칙 확인</b>2장. 강의계획서와 과제 설명부터</div>
+  <div class="me"><b>직접 초안</b>7장. 10분이라도 혼자 먼저</div>
+  <div><b>AI 피드백</b>8장. 빈틈과 반론을 묻는다</div>
+  <div class="me"><b>검증</b>9장. 원문, 교차, 디테일</div>
+  <div><b>사용 표기</b>9장. 두 문장으로 밝힌다</div>
+  <div class="me"><b>기록</b>6장. 버전 기록과 대화 기록</div>
+ </div>
+ <p>복잡해 보여도, 한두 번 해 보면 몸에 붙습니다. 그리고 이 흐름대로 한 과제는 누가 물어도 내 말로 설명할 수 있습니다.</p>
+
+ <h3>시험</h3>
+ <p>시험은 루틴 가운데 가장 단순합니다. 평가 규칙을 지키고, 허용되지 않은 도구는 쓰지 않습니다. 5장에서 본 것처럼 한 번의 선택이 응시 자격 박탈과 형사 고발로 이어지는 시대입니다. 시험 규칙이 애매하면 시험 전에 묻습니다. 시험 중에 판단하지 않습니다.</p>
+ <p>그리고 사실, 시험을 가장 확실하게 준비하는 방법은 앞의 네 칸을 지키는 것입니다. 예습으로 질문을 만들고, 수업에 집중하고, 퀴즈로 꺼내 보고, 과제를 내 손으로 한 학생은 시험장에서 AI가 필요하지 않습니다.</p>
+
+ <h3>그리고, 세상은 지금도 변하고 있다</h3>
+ <p>여기까지가 AI와 함께 공부하는 습관입니다. 그런데 그사이 AI는 또 달라지고 있습니다. 묻고 답을 받는 생성형 AI를 넘어, 목표만 주면 스스로 계획을 세우고 도구를 쓰고 일을 끝까지 처리하는 AI가 나왔습니다. AI에게 일을 맡기는 시대일수록, 방향을 정하고 결과를 책임지는 사람이 더 필요합니다. 도구가 강해질수록 다루는 사람의 역량이 더 중요해지는 것이지요. 5부에서는 그 시대에 대학생이 졸업까지 무엇을 길러야 할지 다룹니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>수업 전에는 질문을 만들고, 수업 중에는 AI를 내려놓고, 복습은 퀴즈로 꺼내 보고, 과제는 규칙에서 기록까지 한 줄로 잇고, 시험에서는 규칙을 지킨다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>다섯 칸 가운데 지금 내가 가장 지키지 못하는 칸은 어디인가?</li><li>다음 주 한 과목을 골라 이 루틴을 처음부터 끝까지 한 번 따라가 보자. 어디가 가장 어려웠나?</li></ul></div>
+ <a class="next" href="#ch11">→ 5부 11장에서는 AI가 일을 하기 시작한 지금, 무엇이 달라졌는지 봅니다</a>
+</section>
+
+<section class="ch" id="ch11">
+ <p class="kicker">5부 에이전트 시대, 방향은 내가 · 11장</p>
+ <h2>AI가 일을 하기 시작했다</h2>
+ <p>2026년 9월 6일, 엔비디아의 젠슨 황 CEO가 X에 짧은 글을 올렸습니다. OpenAI가 GPT-6 Astra를 공개한 직후였습니다.</p>
+ <blockquote><p>“From ChatGPT to o1 to Astra in 4 years. AGI has arrived.”</p><p>ChatGPT에서 o1을 거쳐 Astra까지 4년. <button class="term" data-t="agi">AGI</button>가 도래했다.</p></blockquote>
+ <p>그의 선언은 이번이 처음이 아니었습니다. 같은 해 3월 렉스 프리드먼의 팟캐스트에서도 “AI가 10억 달러 가치의 회사를 세울 수 있는 때가 언제냐”는 질문에 “지금이라고 생각한다. 우리는 AGI에 도달했다”고 답했습니다.</p>
+
+ <h3>AGI 선언을 읽는 법</h3>
+ <p>이런 선언을 들으면 겁부터 나기 쉽습니다. 하지만 4부에서 익힌 습관대로, 믿기 전에 따져 볼 필요가 있습니다.</p>
+ <div class="flow three">
+  <div><b>선언의 기준</b>AI가 10억 달러 가치의 회사를 세울 수 있는가. 그 회사가 오래 유지될 필요는 없다는 단서가 붙었습니다.</div>
+  <div><b>반론</b>AGI의 정의는 아직 합의되지 않았습니다. AI 칩을 파는 회사 대표의 발언이라는 비판도 있습니다.</div>
+  <div class="me"><b>분명한 변화</b>AI가 목표를 받아 여러 단계의 일을 스스로 끝내기 시작했습니다.</div>
+ </div>
+ <p>정의는 논쟁 중이지만, 일하는 방식이 이미 바뀌었다는 점은 분명합니다. 이 책의 앞부분에서 다룬 AI는 주로 묻고 답하는 생성형 AI였습니다. 5부의 주인공은 목표를 받아 스스로 일하는 <button class="term" data-t="agent">에이전트</button>입니다.</p>
+
+ <h3>에이전트는 이렇게 일한다</h3>
+ <p>“다음 주 부산 출장 일정을 잡아 줘”라고 맡기면, 에이전트는 일정을 확인하고, 교통편을 검색하고, 숙소를 비교하고, 예약 초안까지 만듭니다. 그 안에서 네 단계를 거칩니다.</p>
+ <div class="steps">
+  <div><span>1. 목표 이해</span><em>요청의 의도와 완료 조건을 파악한다</em></div>
+  <div><span>2. 계획 수립</span><em>작업을 단계로 나누고 순서를 정한다</em></div>
+  <div><span>3. 도구 실행</span><em>검색, 코드, 앱을 직접 사용해 작업한다</em></div>
+  <div><span>4. 검토와 수정</span><em>결과를 점검하고 필요하면 다시 시도한다</em></div>
+ </div>
+ <p>AI 연구자 안드레 카파시는 2025년 2월 2일, 이런 흐름을 <button class="term" data-t="vibe">바이브 코딩</button>이라는 말로 불렀습니다. 분위기에 몸을 맡기고, 코드가 존재한다는 사실조차 잊고 만드는 방식이라고요. 그는 음성으로 AI에게 말하고 키보드는 거의 만지지 않는다고 했습니다. 다만 주말에 해 보는 일회성 프로젝트라는 단서를 달았습니다. 그보다 앞선 2023년에는 이렇게 말하기도 했습니다. “가장 인기 있는 새 프로그래밍 언어는 영어다.” 이제 말로 일을 시키는 시대라는 뜻입니다.</p>
+
+ <h3>울퉁불퉁한 능력의 경계</h3>
+ <p>그렇다면 AI는 모든 것을 잘할까요. 스탠퍼드 HAI의 2026 AI Index 보고서는 흥미로운 대비를 보여 줍니다.</p>
+ <div class="nums">
+  <div><b>금메달</b>국제수학올림피아드. Gemini Deep Think가 2025년 35점으로 금메달 수준에 올랐습니다.</div>
+  <div><b>50.1%</b>아날로그 시계 읽기. 최고 모델의 정답률입니다. 사람은 90.1%.</div>
+  <div><b>66%</b>컴퓨터 조작 과제. 1년 새 12%에서 약 66%로 뛰었지만, 세 번 중 한 번은 실패합니다.</div>
+ </div>
+ <p>올림피아드 문제는 풀면서 시계는 절반밖에 못 읽습니다. AI의 능력은 고르게 높지 않고 울퉁불퉁합니다. 어디서 잘하고 어디서 틀릴지 미리 알기 어렵다는 뜻이고, 그래서 결과를 확인하는 사람이 필요합니다. 그럴듯함과 정확함은 다릅니다.</p>
+
+ <h3>틀린 답과 틀린 행동</h3>
+ <p>에이전트 시대에 확인이 더 중요해지는 이유가 하나 더 있습니다.</p>
+ <div class="ba">
+  <div><span>생성형 AI의 위험</span>틀린 답, 가짜 출처, 편향. 결과물을 쓰지 않으면 그만입니다.</div>
+  <div><span>에이전트의 위험</span>틀린 행동, 개인정보 노출, 잘못된 전송과 결제. 실제 세상에 영향을 줍니다.</div>
+ </div>
+ <p>챗봇이 틀리면 틀린 답이 나오지만, 에이전트가 틀리면 틀린 행동이 일어납니다. 행동할 권한이 커질수록 위험도 커집니다. 3부에서 본 확인의 습관이 에이전트 시대에 더 무거워지는 까닭입니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>AGI의 정의는 논쟁 중이지만 AI가 목표를 받아 스스로 일하기 시작한 것은 분명하고, 그 능력은 울퉁불퉁해서 틀린 행동을 걸러 낼 사람의 확인이 더 중요해졌다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>내 전공에서 에이전트에게 맡길 수 있을 법한 일 하나와, 맡기면 위험한 일 하나는 무엇일까?</li><li>“AGI가 왔다”는 말을 들었을 때, 나는 어떤 근거를 확인하고 싶은가?</li></ul></div>
+ <p class="src"><b>출처</b> Lex Fridman Podcast #494 (2026.03.22). Jensen Huang, X (2026.09.06). Andrej Karpathy, X (2025.02.02). Stanford HAI (2026.04). The 2026 AI Index Report: Technical Performance (ClockBench, OSWorld).</p>
+ <a class="next" href="#ch12">→ 12장에서는 이런 변화 속에서 일과 역할이 어떻게 바뀌는지 봅니다</a>
+</section>
+
+<section class="ch" id="ch12">
+ <p class="kicker">5부 에이전트 시대, 방향은 내가 · 12장</p>
+ <h2>역할이 바뀐다</h2>
+ <p>지금 1학년이라면 졸업은 몇 년 뒤입니다. 그때의 일터는 지금과 얼마나 다를까요. 세계경제포럼(WEF)의 「미래 일자리 보고서 2025」가 몇 가지 숫자를 내놓았습니다.</p>
+
+ <h3>졸업할 즈음, 필요한 역량이 바뀐다</h3>
+ <div class="nums">
+  <div><b>39%</b>2030년까지 바뀔 것으로 예상되는 근로자 핵심 역량의 비중</div>
+  <div><b>1억 7천만</b>2030년까지 새로 생기는 일자리</div>
+  <div><b>9천 2백만</b>같은 기간 사라지는 일자리</div>
+  <div><b>7천 8백만</b>순증</div>
+ </div>
+ <p>일자리 숫자는 2025년부터 2030년까지 전 세계를 본 전망입니다. 사라지는 일자리보다 생기는 일자리가 더 많습니다. 일자리가 사라진다기보다 자리가 옮겨 간다고 읽는 편이 정확합니다. 문제는 옮겨 간 자리에서 요구하는 역량이 지금과 다르다는 점입니다. 지금 가진 핵심 역량의 열에 넷 가까이가 바뀝니다.</p>
+
+ <h3>일의 네 가지 유형</h3>
+ <div class="layers">
+  <div><b>자동화되는 일</b>정형화된 반복 업무. 자료 입력, 1차 번역, 문서 정리. 에이전트의 비중이 가장 높습니다.</div>
+  <div><b>증강되는 일</b>분석, 기획, 디자인. 사람이 에이전트와 함께 수행합니다.</div>
+  <div><b>새로 생기는 일</b>에이전트를 설계하고 운영하고 품질을 평가하는 일.</div>
+  <div><b>사람에게 남는 일</b>책임 있는 결정, 신뢰 관계, 윤리적 판단. 사람의 비중이 가장 높습니다.</div>
+ </div>
+ <p>분야별로 보면 이렇게 나뉩니다.</p>
+ <div class="scroll"><table>
+  <thead><tr><th>분야</th><th>에이전트가 맡는 일</th><th>사람이 맡는 일</th></tr></thead>
+  <tbody>
+   <tr><th>소프트웨어 개발</th><td>코드 작성과 테스트</td><td>설계 결정과 코드 리뷰</td></tr>
+   <tr><th>리서치·기획</th><td>자료 수집과 요약, 초안</td><td>질문 설정과 결론 판단</td></tr>
+   <tr><th>마케팅</th><td>콘텐츠 제작과 성과 분석</td><td>브랜드 방향과 고객 이해</td></tr>
+   <tr><th>고객 지원</th><td>반복 문의 응대와 처리</td><td>예외 상황과 관계 관리</td></tr>
+  </tbody>
+ </table></div>
+ <p>오른쪽 칸을 보세요. 질문을 정하고, 결론을 판단하고, 방향을 잡고, 관계를 맡는 일입니다. 4부 7장의 “맡기면 안 되는 일” 목록과 놀랄 만큼 닮았습니다. 대학에서 AI를 대하는 습관이 그대로 일터에서의 역할이 됩니다.</p>
+
+ <h3>신입의 일이 먼저 바뀐다</h3>
+ <p>대학생에게 특히 중요한 변화는 신입 직무입니다.</p>
+ <ul class="tips">
+  <li>자료 조사, 초안 작성 같은 신입 업무가 먼저 자동화됩니다.</li>
+  <li>그래서 신입에게도 결과물을 검토하고 판단하는 역할이 주어집니다.</li>
+  <li>채용에서는 스펙보다 실제로 해 본 경험의 비중이 커집니다.</li>
+ </ul>
+ <p>예전에는 신입이 초안을 쓰고 선배가 검토했습니다. 이제 초안은 에이전트가 쓰고, 신입이 검토합니다. 검토할 수 있으려면 무엇이 맞는지 알아야 합니다. 2부에서 본 인지적 빚이 쌓인 사람은 이 자리에서 가장 먼저 어려움을 겪을 겁니다.</p>
+ <blockquote><p>“AI가 당신의 일자리를 가져가는 것이 아니다. AI를 쓰는 누군가가 가져간다.”</p><p>경제학자 리처드 볼드윈 (2023)</p></blockquote>
+ <p>이 말에 하나를 덧붙이고 싶습니다. AI를 쓰는 누군가 가운데서도, AI의 결과를 판단할 수 있는 사람이 그 자리를 지킵니다.</p>
+
+ <h3>여러분의 역할이 바뀝니다</h3>
+ <div class="ba">
+  <div><span>지금까지</span>일을 하는 사람<br>AI를 쓰는 사람</div>
+  <div><span>앞으로</span>일을 설계하는 사람<br>AI와 함께 성장하는 사람</div>
+ </div>
+
+ <div class="box sum"><b>한 줄 요약</b>일자리는 사라지기보다 옮겨 가고, 신입의 일은 초안 쓰기에서 검토와 판단으로 바뀌니, 일을 하는 사람에서 일을 설계하는 사람으로 준비해야 한다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>내가 가고 싶은 직무의 일 가운데 네 가지 유형에 하나씩 해당하는 일을 찾아보자.</li><li>신입으로 에이전트의 초안을 검토해야 한다면, 그때 필요한 판단의 기준을 나는 지금 쌓고 있는가?</li></ul></div>
+ <p class="src"><b>출처</b> World Economic Forum (2025). The Future of Jobs Report 2025. Richard Baldwin (2023).</p>
+ <a class="next" href="#ch13">→ 13장에서는 이 시대에 필요한 다섯 가지 힘을 봅니다</a>
+</section>
+
+<section class="ch" id="ch13">
+ <p class="kicker">5부 에이전트 시대, 방향은 내가 · 13장</p>
+ <h2>다섯 가지 힘</h2>
+ <p>WEF 보고서는 앞으로 가장 빠르게 중요해질 역량의 순위도 내놓았습니다.</p>
+ <div class="scroll"><table>
+  <thead><tr><th>순위</th><th>역량</th><th>유형</th><th>대학생의 준비</th></tr></thead>
+  <tbody>
+   <tr><td>1</td><td>AI와 빅데이터</td><td>기술 역량</td><td>데이터 분석 과목 이수</td></tr>
+   <tr><td>2</td><td>네트워크와 사이버보안</td><td>기술 역량</td><td>보안 기초 개념 학습</td></tr>
+   <tr><td>3</td><td>기술 리터러시</td><td>기술 역량</td><td>새 도구를 꾸준히 사용</td></tr>
+   <tr><td>4</td><td>창의적 사고</td><td>인지 역량</td><td>전공 밖 프로젝트 참여</td></tr>
+  </tbody>
+ </table></div>
+ <p>목록의 위쪽은 기술입니다. 그런데 기술만으로는 에이전트와 일하기 어렵습니다. 저는 에이전트 시대의 대학생에게 필요한 힘을 다섯 가지로 정리합니다.</p>
+ <div class="layers">
+  <div><b>1. 질문하는 힘 (문제 정의력)</b>무엇이 진짜 문제인지 스스로 찾아내는 능력</div>
+  <div><b>2. 판단하는 힘 (비판적 사고와 윤리)</b>AI의 답을 검증하고 책임 있게 선택하는 능력</div>
+  <div><b>3. 지휘하는 힘 (AI 협업과 설계)</b>AI 에이전트를 팀원처럼 설계하고 이끄는 능력</div>
+  <div><b>4. 연결하는 힘 (공감, 소통, 협업)</b>사람의 마음을 읽고 함께 해내는 능력</div>
+  <div><b>5. 배우는 힘 (학습 민첩성)</b>빠르게 배우고 기꺼이 다시 배우는 능력</div>
+ </div>
+
+ <h3>1. 질문하는 힘</h3>
+ <p>AI가 답을 만드는 시대에 사람은 질문을 만듭니다. 답은 에이전트가 빠르게 내지만, 무엇을 물을지는 사람이 정합니다. 무엇이 진짜 문제인지 찾아내고, 그 문제가 풀 가치가 있는지 먼저 판단하는 힘입니다. 4부 8장의 질문법이 이 힘의 연습이기도 합니다.</p>
+
+ <h3>2. 판단하는 힘</h3>
+ <p>결과를 그대로 쓰지 않고 출처와 근거를 확인하고, 받은 답에 반대 의견을 세워 다시 따져 보고, 결과에 책임을 지며 옳지 않은 사용은 거절할 줄 아는 힘입니다. 3부와 9장에서 연습한 것이 바로 이 힘입니다.</p>
+ <p>판단하려면 기준이 필요합니다. 그 기준은 어디서 올까요. 저는 <button class="term" data-t="tshape">T자형 전문성</button>으로 설명합니다. 세로 막대는 한 분야의 깊이입니다. 에이전트의 결과물이 맞는지 판단할 기준은 전공 지식에서 나옵니다. 가로 막대는 인접 분야에 대한 이해입니다. 기획, 데이터, 디자인, 비즈니스를 두루 알면 여러 작업을 하나의 결과로 엮을 수 있습니다.</p>
+ <blockquote><p>AI 시대일수록 전공 공부가 더 중요해집니다.</p></blockquote>
+
+ <h3>3. 지휘하는 힘</h3>
+ <p>에이전트를 팀원처럼 이끄는 힘입니다. 그 바탕에는 <button class="term" data-t="literacy">AI 리터러시</button>가 있습니다. 도구의 원리와 한계(환각, 편향, 정보의 최신성)를 알고, 일을 단계로 나눠 명확하게 맡기고, 결과물을 그대로 쓰지 않고 확인하는 것. AI 리터러시는 프롬프트 요령이 아니라 습관입니다.</p>
+ <p>일을 잘 맡기려면 네 가지를 담으면 됩니다.</p>
+ <div class="scroll"><table>
+  <thead><tr><th>요소</th><th>질문</th><th>예시</th></tr></thead>
+  <tbody>
+   <tr><th>목표</th><td>무엇을 끝내야 하는가</td><td>“경쟁사 세 곳의 요금제를 비교해 줘”</td></tr>
+   <tr><th>맥락</th><td>누구를 위한 일인가</td><td>“신규 요금제 기획 회의에 쓸 자료야”</td></tr>
+   <tr><th>제약</th><td>지켜야 할 조건은</td><td>“공식 자료만, 2026년 기준으로”</td></tr>
+   <tr><th>완료 기준</th><td>어떤 상태면 끝인가</td><td>“비교표 한 장과 시사점 세 줄”</td></tr>
+  </tbody>
+ </table></div>
+ <div class="prompt"><b>위임 틀</b><p>“[목표]를 해 줘. [맥락]에 쓸 거야. [제약]은 지켜 줘. [완료 기준]이 되면 끝이야.”</p><span>대괄호를 채워 과제나 프로젝트에 맞게 씁니다.</span><button class="copy" type="button">복사</button></div>
+
+ <h3>4. 연결하는 힘</h3>
+ <p>사용자와 동료가 무엇을 원하는지 읽어 내고, 사람과 에이전트가 함께 일하는 팀에서 목표를 맞추고 설명하고, 기획, 데이터, 디자인 같은 인접 분야를 전공과 잇는 힘입니다. 에이전트가 늘수록 사람 사이를 잇는 일은 더 중요해집니다.</p>
+
+ <h3>5. 배우는 힘</h3>
+ <p>새 도구가 나오면 직접 써 보고 한계를 정리하고, 도구가 바뀌어도 빠르게 다시 배우고, 기초 지식을 쌓아 AI의 오류와 편향을 알아보는 힘입니다. 도구의 이름은 바뀝니다. 남는 것은 다시 배우는 습관입니다.</p>
+ <figure>
+  <svg viewBox="0 0 600 260" role="img" aria-label="시간이 지날수록 판단하고 검증하며 쓰는 사람의 실력 선은 올라가고, 답만 옮겨 쓰는 사람의 선은 평평해 둘 사이 격차가 벌어지는 개념도">
+   <path d="M60 20 V220 H580" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="2"/>
+   <path d="M60 200 C200 180 380 110 560 40" fill="none" style="stroke:var(--deep)" stroke-width="4"/>
+   <path d="M60 200 C200 192 380 186 560 180" fill="none" style="stroke:var(--acc)" stroke-width="4" stroke-dasharray="8 6"/>
+   <path d="M540 52 V170" stroke="currentColor" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+   <text x="468" y="34" font-size="15" style="fill:var(--deep)" font-family="IBM Plex Sans KR,sans-serif" font-weight="700">판단하고 검증하며 쓰는 사람</text>
+   <text x="380" y="204" font-size="15" style="fill:var(--acc)" font-family="IBM Plex Sans KR,sans-serif" font-weight="700">답만 옮겨 쓰는 사람</text>
+   <text x="508" y="118" font-size="14" fill="currentColor" font-family="IBM Plex Sans KR,sans-serif">격차</text>
+   <text x="20" y="28" font-size="14" fill="currentColor" font-family="IBM Plex Sans KR,sans-serif">실력</text>
+   <text x="540" y="246" font-size="14" fill="currentColor" font-family="IBM Plex Sans KR,sans-serif">시간 →</text>
+  </svg>
+  <figcaption>AI 활용 격차 개념도. 결과물을 얻은 것과 실력이 생긴 것의 차이는 시간이 갈수록 벌어집니다.</figcaption>
+ </figure>
+ <p>처음에는 두 사람의 차이가 거의 보이지 않습니다. 둘 다 과제를 내고, 둘 다 비슷한 점수를 받습니다. 하지만 한 사람은 매번 판단하고 검증하며 실력을 쌓고, 다른 사람은 답만 옮겨 씁니다. 졸업할 즈음 그 차이는 따라잡기 어려울 만큼 벌어집니다. 들어가며의 학생 A와 학생 B가 몇 년 뒤 만나게 될 모습입니다.</p>
+ <blockquote><p>“AI가 에이전트가 되었다고 해서, 인간이 관객이 되어서는 안 된다.”</p></blockquote>
+
+ <div class="box sum"><b>한 줄 요약</b>에이전트 시대에는 질문하고, 판단하고, 지휘하고, 연결하고, 배우는 다섯 가지 힘이 필요하고, AI가 속도를 낸다면 방향은 내가 정한다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>다섯 가지 힘 가운데 지금 가장 강한 것과 가장 약한 것은 무엇인가?</li><li>다음 과제를 AI에 맡길 때, 위임의 네 요소를 모두 담아 지시해 보자. 결과가 어떻게 달라졌나?</li></ul></div>
+ <p class="src"><b>출처</b> World Economic Forum (2025). The Future of Jobs Report 2025. 다섯 가지 힘과 AI 활용 격차 개념도는 지은이의 정리입니다.</p>
+ <a class="next" href="#ch14">→ 14장에서는 다섯 가지 힘이 실제 프로젝트에서 어떻게 쓰였는지 봅니다</a>
+</section>
+
+<section class="ch" id="ch14">
+ <p class="kicker">5부 에이전트 시대, 방향은 내가 · 14장</p>
+ <h2>다섯 가지 힘의 실제</h2>
+ <p>다섯 가지 힘이 말로만 들리지 않도록, 제가 에이전트와 함께 직접 만든 프로젝트 세 가지를 보여 드리겠습니다. 셋 다 지금 누구나 열어 볼 수 있습니다.</p>
+
+ <h3>코드오피스: 웹툰</h3>
+ <p>제가 쓴 이야기 초안을 에이전트 팀이 이어받아 설정 검토, 대본, 콘티, 컷별 작화, 검수까지 진행하는 휴대폰 세로 스크롤 웹툰입니다.</p>
+ <div class="three">
+  <div><b>연재</b>본편 8화 (2026년 9월 18일부터 28일까지)</div>
+  <div><b>구조</b>총괄 에이전트와 전문 역할 에이전트 6개</div>
+  <div><b>원칙</b>초안, 작화 지시, 공개는 사람이 결정</div>
+ </div>
+ <p class="note"><a href="https://code-office.pages.dev/">code-office.pages.dev</a></p>
+
+ <h3>Fable vs. Astra: 격투게임</h3>
+ <p>대형 언어 모델의 이름을 딴 열두 명의 캐릭터가 겨루는 브라우저 도트 격투게임입니다. 원화 제작부터 회귀 검사, 배포까지 에이전트와 함께 만들고 검증했습니다.</p>
+ <div class="three">
+  <div><b>규모</b>캐릭터 12명, 대진 144개, 3대3 팀전</div>
+  <div><b>원화</b>본체 2,268장, 효과 261장</div>
+  <div><b>검증</b><button class="term" data-t="regression">회귀 검사</button> 25,394개</div>
+ </div>
+ <p class="note"><a href="https://taehyeonglim.github.io/fable-vs-astra">taehyeonglim.github.io/fable-vs-astra</a></p>
+
+ <h3>한국힙합지도</h3>
+ <p>1995년부터의 녹음 크레딧으로 한국 힙합 아티스트의 협업을 잇는 지도입니다. 모든 연결선에 근거가 된 곡과 출처가 붙습니다.</p>
+ <div class="three">
+  <div><b>규모</b>아티스트 2,756명, 녹음 13,099곡</div>
+  <div><b>지도</b>핵심 아티스트 268명, 협업 4,044건</div>
+  <div><b>원칙</b>근거가 불분명한 크레딧은 연결하지 않는다</div>
+ </div>
+ <p class="note"><a href="https://k-hiphop-map.vercel.app/">k-hiphop-map.vercel.app</a></p>
+
+ <h3>세 프로젝트의 공통점</h3>
+ <p>웹툰, 게임, 데이터 지도. 분야는 다르지만 세 프로젝트는 같은 방식으로 돌아갔습니다.</p>
+ <div class="flow three">
+  <div class="me"><b>목표는 사람이</b>무엇을 만들지, 어디까지 맡길지는 사람이 정의했습니다. 질문하는 힘입니다.</div>
+  <div><b>검증은 자동으로</b>테스트와 검수 기준으로 에이전트의 결과를 확인했습니다. 판단하는 힘입니다.</div>
+  <div class="me"><b>공개는 승인 후</b>최종 결과는 사람이 확인하고 승인한 뒤 공개했습니다. 지휘하는 힘입니다.</div>
+ </div>
+ <p>한국힙합지도의 원칙을 다시 보세요. “근거가 불분명한 크레딧은 연결하지 않는다.” 에이전트는 수천 곡의 크레딧을 빠르게 모아 주지만, 무엇을 지도에 올릴지는 사람이 정합니다. 9장의 세 번 확인이 프로젝트의 원칙이 된 모습입니다. 코드오피스에서 공개를 사람이 결정한 것도 같은 이치입니다. 에이전트가 아무리 많은 일을 해도, 이름을 걸고 내놓는 결정은 사람의 몫입니다.</p>
+ <p>이런 프로젝트가 교수만의 일이라고 생각할 필요는 없습니다. 규모는 작아도 됩니다. 내 전공에서 풀고 싶은 문제 하나를 정하고, 에이전트와 함께 만들고, 기준을 세워 확인하고, 내 판단으로 내놓으면 됩니다. 그 과정 자체가 15장에서 말할 포트폴리오가 됩니다.</p>
+
+ <div class="box sum"><b>한 줄 요약</b>에이전트와 만든 세 프로젝트는 모두 목표는 사람이 정하고, 검증은 기준으로 하고, 공개는 사람이 승인하는 방식으로 다섯 가지 힘을 실제로 썼다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>내 전공이나 관심사에서 에이전트와 함께 만들어 보고 싶은 작은 프로젝트는 무엇인가?</li><li>그 프로젝트에서 “근거가 불분명하면 하지 않는다” 같은 나만의 원칙을 하나 정한다면?</li></ul></div>
+ <a class="next" href="#ch15">→ 15장에서는 졸업까지 무엇을 해야 할지 설계합니다</a>
+</section>
+
+<section class="ch" id="ch15">
+ <p class="kicker">5부 에이전트 시대, 방향은 내가 · 15장</p>
+ <h2>졸업까지의 설계</h2>
+ <p>마지막 장은 지금부터 졸업까지 무엇을 할지에 관한 이야기입니다. 전공마다, 학년마다 할 일이 조금씩 다릅니다.</p>
+
+ <h3>전공 계열별 적용</h3>
+ <div class="scroll"><table>
+  <thead><tr><th>계열</th><th>에이전트 활용</th><th>쌓아야 할 전문성</th></tr></thead>
+  <tbody>
+   <tr><th>인문</th><td>문헌 조사와 번역 초안</td><td>해석과 맥락, 글의 설득력</td></tr>
+   <tr><th>사회·경영</th><td>데이터 수집과 분석 보고</td><td>시장과 사람에 대한 이해</td></tr>
+   <tr><th>공학·자연</th><td>코드 작성과 실험 자동화</td><td>시스템 설계와 검증 능력</td></tr>
+   <tr><th>예술·디자인</th><td>시안 생성과 변형</td><td>취향, 콘셉트, 최종 선택</td></tr>
+  </tbody>
+ </table></div>
+ <p>어느 계열이든 오른쪽 칸이 13장에서 말한 T자형의 세로 막대입니다. 에이전트가 왼쪽을 빠르게 해 줄수록, 오른쪽을 가진 사람의 가치가 커집니다.</p>
+
+ <h3>졸업까지의 로드맵</h3>
+ <div class="flow">
+  <div><b>1학년 · 탐색과 기초</b>관심 분야와 도구를 체험하고, 전공 기초와 AI 리터러시를 쌓습니다.</div>
+  <div class="me"><b>2학년 · 프로젝트</b>실습, 캡스톤, 현장실습으로 실제 문제를 풀어 봅니다.</div>
+  <div><b>졸업 학년 · 증명</b>포트폴리오와 현장 경험으로 나를 보여 줍니다.</div>
+ </div>
+ <p>졸업 이후에는 현장에서도 평생 학습 루틴을 이어 갑니다. 무게중심은 실제 문제를 풀어 보는 프로젝트 경험에 둡니다. 3년제 학과라면 2~3학년에 걸쳐 프로젝트와 증명을 나눠 진행하고, 앞 단계가 늦었다면 압축해서 함께 해도 됩니다.</p>
+
+ <h3>시작 단계와 비용</h3>
+ <div class="scroll"><table>
+  <thead><tr><th>단계</th><th>도구와 환경</th><th>월 비용 (예시)</th></tr></thead>
+  <tbody>
+   <tr><th>입문</th><td>Google AI Studio, Antigravity</td><td>무료</td></tr>
+   <tr><th>초보</th><td>ChatGPT Plus 또는 Claude Pro</td><td>약 3만원 ($20)</td></tr>
+   <tr><th>중수</th><td><button class="term" data-t="terminal">터미널</button>과 Codex CLI, Claude Code</td><td>약 15만원 ($100)</td></tr>
+   <tr><th>고수</th><td>멀티세션과 원격 서버 운영</td><td>30~50만원 이상</td></tr>
+  </tbody>
+ </table></div>
+ <p class="note">2026년 기준 예시입니다. 요금은 자주 바뀌니, 학생 할인이나 학교 라이선스가 있는지 먼저 확인하세요.</p>
+ <p>처음부터 비싼 단계로 갈 필요는 없습니다. 무료 단계에서 충분히 써 보고, 내가 하려는 일에 그 도구가 정말 필요할 때 한 단계씩 올라가면 됩니다. 도구를 바꾸는 것보다 4부의 습관을 지키는 것이 먼저입니다.</p>
+
+ <h3>포트폴리오가 바뀐다</h3>
+ <div class="ba">
+  <div><span>이전의 증명 방식</span>무엇을 가졌는가. 자격증, 어학 점수, 활동 목록처럼 가진 것을 나열했습니다.</div>
+  <div><span>앞으로의 증명 방식</span>어떻게 풀었는가. 어떤 문제를 정의했고, AI와 함께 어떻게 풀었고, 무엇을 배웠는지 과정을 기록합니다.</div>
+ </div>
+ <p>결과물보다 과정의 기록이 포트폴리오가 됩니다. 6장에서 억울한 의심을 피하려고 남긴 버전 기록, 초안, AI 대화 기록이 여기서 다시 쓰입니다. 나를 지키던 기록이 나를 보여 주는 기록이 되는 셈입니다.</p>
+
+ <h3>이번 학기 실천 과제</h3>
+ <ul class="check">
+  <li><b>질문하는 힘:</b> 전공 수업에서 풀고 싶은 진짜 문제 하나를 정한다.</li>
+  <li><b>판단하는 힘:</b> AI가 준 출처를 매번 원문으로 확인한다.</li>
+  <li><b>지휘하는 힘:</b> 전공 과제 하나를 에이전트와 함께 수행하고 과정을 기록한다.</li>
+  <li><b>연결하는 힘:</b> 관심 직무의 현직자 세 명에게 일의 변화를 묻는다.</li>
+  <li><b>배우는 힘:</b> 매주 새 AI 도구 하나를 써 보고 한계를 정리한다.</li>
+ </ul>
+ <p>지휘하는 힘의 과제를 할 때는 그 수업의 AI 규칙부터 확인하는 것을 잊지 마세요. 2장의 첫 번째 습관은 졸업할 때까지 유효합니다.</p>
+ <blockquote><p>졸업할 때, 여러분은 어떤 사람이 되어 있을까요?</p></blockquote>
+
+ <div class="box sum"><b>한 줄 요약</b>전공의 깊이를 쌓고, 학년마다 탐색에서 프로젝트와 증명으로 나아가고, 도구는 필요할 때 한 단계씩 올리고, 과정의 기록을 포트폴리오로 만든다.</div>
+ <div class="box q"><b>스스로 답해 볼 질문</b><ul><li>이번 학기 실천 과제 다섯 가지 가운데 이번 주에 바로 시작할 하나는 무엇인가?</li><li>졸업할 때 포트폴리오에 담고 싶은 “내가 정의하고 푼 문제” 하나를 지금 적어 보자.</li></ul></div>
+ <p class="src"><b>출처</b> 전공 계열별 적용, 로드맵, 시작 단계와 비용은 지은이의 정리이며, 비용은 2026년 기준 예시입니다.</p>
+ <a class="next" href="#outro">→ 마치며에서 이 책의 이야기를 정리합니다</a>
+</section>
+
+<section class="ch" id="outro">
+ <p class="kicker">마치며</p>
+ <h2>길의 주인은 결국 나다</h2>
+ <p>들어가며에서 두 학생의 말을 소개했습니다. 같은 도구를 쓰고, 한 학생은 “깊은 이해에 집중할 수 있었다”고 했고, 다른 학생은 “뇌를 전혀 쓰지 않고 있다”고 했습니다. 열다섯 장을 지나온 지금, 두 학생을 가른 것이 도구가 아니었다는 점은 분명해졌을 겁니다.</p>
+ <p>갈림길은 작은 순간에 있었습니다. 과제를 받자마자 AI 창을 여는가, 10분이라도 혼자 먼저 적어 보는가. AI가 준 출처를 그대로 옮기는가, 원문을 한 번 열어 보는가. 답을 받아 적는가, 질문을 받아 스스로 푸는가. 하나하나는 사소해 보이지만, 13장의 격차 그림처럼 그 차이는 학기가 지날수록 벌어집니다.</p>
+
+ <h3>제목으로 돌아가며</h3>
+ <div class="three">
+  <div><b>기대지 말고</b>생각을 통째로 맡기면 인지적 빚이 쌓이고, 아는 것 같은 착각이 남습니다.</div>
+  <div><b>속이지 말고</b>규칙을 먼저 확인하고, 세 번 확인하고, 썼다면 두 문장으로 밝힙니다.</div>
+  <div><b>성장에 쓰자</b>AI를 정답 기계가 아니라 질문을 던지는 튜터로, 일을 함께하는 팀원으로 씁니다.</div>
+ </div>
+ <blockquote><p>AI는 공부를 대신해 주지 않습니다. 공부를 더 깊게 해 줄 뿐입니다.</p></blockquote>
+ <p>5부에서 본 것처럼 AI는 이제 답하는 데서 그치지 않고 일을 합니다. 그럴수록 무엇을 물을지, 무엇이 맞는지, 어디로 갈지를 정하는 사람의 자리는 더 무거워집니다. 그 자리에 앉을 힘은 대학에서의 공부, 그것도 AI와 함께하는 공부에서 길러집니다.</p>
+ <p>이 책의 습관을 모두 지킬 필요는 없습니다. 오늘 하나만 골라 보세요. 다음 과제에서 AI를 열기 전에 10분만 먼저 적어 보는 것이어도 좋고, 참고문헌 하나의 원문을 열어 보는 것이어도 좋습니다. 하나가 습관이 되면 다음 하나는 훨씬 쉬워집니다.</p>
+ <blockquote><p>AI가 나 대신 걷게 하지 말고, 더 멀리 걷는 데 쓰세요. 그 길의 주인은 결국 나입니다.</p></blockquote>
+ <p>AI에게 실행력은 빌리되, 판단력과 방향키는 넘기지 마세요. 여러분이 졸업할 때, 조금이라도 더 자란 사람이 되어 있기를 바랍니다.</p>
+ <a class="next" href="#appendix">→ 부록에는 바로 꺼내 쓸 수 있는 카드와 문구를 모았습니다</a>
+</section>
+
+<section class="ch" id="appendix">
+ <p class="kicker">부록</p>
+ <h2>꺼내 쓰는 카드</h2>
+ <p>본문에 흩어져 있던 체크리스트와 문구를 한곳에 모았습니다. 휴대폰에 이 페이지를 열어 두고 과제할 때 꺼내 쓰세요. 문구 상자의 복사 버튼을 누르면 따옴표를 뺀 문장이 복사됩니다.</p>
+
+ <h3 id="ap-check">A. 셀프 체크 카드</h3>
+ <p><b>나는 기대고 있지 않을까</b> (4장). 세 개 이상이면 습관을 점검할 때입니다.</p>
+ <ul class="check">
+  <li>과제를 받으면 생각하기 전에 AI 창부터 연다.</li>
+  <li>AI 답을 읽으면 이해한 것 같은데, 막상 설명은 못 한다.</li>
+  <li>AI 없이는 첫 문장을 시작하기 어렵다.</li>
+  <li>AI가 알려 준 출처를 직접 열어 본 적이 거의 없다.</li>
+  <li>내 의견을 정해야 할 때도 AI에게 먼저 묻는다.</li>
+ </ul>
+ <p><b>믿기 전에 세 번 확인했나</b> (9장)</p>
+ <ul class="check">
+  <li>원문: AI가 알려 준 출처를 직접 열어 실제로 있는지, 내용이 맞는지 봤다.</li>
+  <li>교차: 교재, 강의 자료, 공신력 있는 기관의 자료와 맞춰 봤다.</li>
+  <li>디테일: 숫자, 인용문, 이름, 연도, 쪽수를 한 번 더 확인했다.</li>
+ </ul>
+ <p><b>과제 하나의 흐름을 지켰나</b> (10장)</p>
+ <ul class="check">
+  <li>규칙 확인: 강의계획서와 과제 설명에서 AI 규칙을 먼저 봤다.</li>
+  <li>직접 초안: AI를 열기 전에 10분이라도 혼자 먼저 적었다.</li>
+  <li>AI 피드백: 답 대신 빈틈과 반론을 물었다.</li>
+  <li>검증: 원문, 교차, 디테일로 세 번 확인했다.</li>
+  <li>사용 표기: 썼다면 두 문장으로 밝혔다.</li>
+  <li>기록: 버전 기록과 AI 대화 기록을 남겼다.</li>
+ </ul>
+
+ <h3 id="ap-q">B. 질문 카드</h3>
+ <p><b>튜터로 쓰는 네 가지 질문</b> (8장)</p>
+ <div class="prompt"><b>답 대신 질문</b><p>“바로 답을 알려 주지 말고, 내가 스스로 풀 수 있게 질문으로 이끌어 줘.”</p><span>생각하는 과정을 내가 직접 밟습니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="prompt"><b>설명 검증</b><p>“내가 이해한 내용을 설명해 볼게. 틀리거나 빠진 부분을 짚어 줘.”</p><span>설명할 수 있어야 진짜 아는 것입니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="prompt"><b>복습 퀴즈</b><p>“오늘 배운 내용으로 퀴즈 5문제를 내 줘. 정답은 내가 답한 뒤에 알려 줘.”</p><span>꺼내 보는 연습이 기억을 단단하게 만듭니다.</span><button class="copy" type="button">복사</button></div>
+ <div class="prompt"><b>반론 요청</b><p>“내 주장의 약점과 반대 논리를 3가지 찾아 줘.”</p><span>비판적 사고의 스파링 파트너가 됩니다.</span><button class="copy" type="button">복사</button></div>
+ <p><b>규칙이 애매할 때 교수님께</b> (2장)</p>
+ <div class="prompt"><b>AI 사용 문의</b><p>“교수님, 이번 보고서에서 생성형 AI를 자료 요약과 문장 다듬기에 써도 되는지 여쭙고 싶습니다. 쓴다면 어떤 방식으로 밝히면 될까요?”</p><span>쓰고 싶은 용도를 구체적으로 바꿔 넣습니다.</span><button class="copy" type="button">복사</button></div>
+ <p><b>에이전트에게 일을 맡길 때</b> (13장)</p>
+ <div class="prompt"><b>위임 틀</b><p>“[목표]를 해 줘. [맥락]에 쓸 거야. [제약]은 지켜 줘. [완료 기준]이 되면 끝이야.”</p><span>목표, 맥락, 제약, 완료 기준 네 가지를 채웁니다.</span><button class="copy" type="button">복사</button></div>
+
+ <h3 id="ap-disclose">C. 과제용 사용 표기 문구</h3>
+ <p>9장의 두 문장입니다. 첫 문장은 어디에 무엇을 위해 썼는지, 둘째 문장은 검토와 책임이 나에게 있다는 내용입니다.</p>
+ <div class="prompt"><b>과제용 사용 표기</b><p>“이 과제는 [AI 도구와 버전]을 [활용 목적, 예: 자료 요약, 문장 다듬기]에 활용했습니다. 결과는 제가 직접 검토하고 수정했으며, 내용에 대한 모든 책임은 저에게 있습니다.”</p><span>대괄호 안만 내 상황에 맞게 바꿉니다.</span><button class="copy" type="button">복사</button></div>
+ <p class="note">수업이나 교수가 정한 표기 형식이 있다면 그 형식을 먼저 따르세요. 둘째 문장은 세 번 확인을 실제로 했을 때만 쓸 수 있는 문장입니다.</p>
+
+ <h3 id="ap-tools">D. 도구 단계와 비용</h3>
+ <div class="scroll"><table>
+  <thead><tr><th>단계</th><th>도구와 환경</th><th>월 비용 (예시)</th></tr></thead>
+  <tbody>
+   <tr><th>입문</th><td>Google AI Studio, Antigravity</td><td>무료</td></tr>
+   <tr><th>초보</th><td>ChatGPT Plus 또는 Claude Pro</td><td>약 3만원 ($20)</td></tr>
+   <tr><th>중수</th><td>터미널과 Codex CLI, Claude Code</td><td>약 15만원 ($100)</td></tr>
+   <tr><th>고수</th><td>멀티세션과 원격 서버 운영</td><td>30~50만원 이상</td></tr>
+  </tbody>
+ </table></div>
+ <ul class="tips">
+  <li>결제 전에 학생 할인과 학교 라이선스가 있는지 먼저 확인합니다.</li>
+  <li>무료 단계에서 충분히 써 보고, 하려는 일에 정말 필요할 때 한 단계씩 올라갑니다.</li>
+  <li>도구를 바꾸기 전에 셀프 체크 카드부터 지킵니다.</li>
+ </ul>
+ <p class="note">2026년 기준 예시입니다. 요금과 도구 이름은 자주 바뀝니다.</p>
+ <a class="next" href="#glossary">→ 본문에 나온 용어는 용어 사전에서 다시 찾아볼 수 있습니다</a>
+</section>
+
+<section class="ch" id="glossary">
+ <p class="kicker">부록</p>
+ <h2>용어 사전</h2>
+ <dl id="gl"></dl>
+</section>
+
+<footer>
+ <p>임태형 · 전주교육대학교 초등교육과</p>
+ <p>함께 읽을 책: <a href="https://taehyeonglim.github.io/from-chatbot-to-agent/">「챗봇에서 에이전트로」</a>, <a href="https://taehyeonglim.github.io/ai-in-school/">「AI가 들어온 교실」</a>, <a href="https://taehyeonglim.github.io/ai-for-future-teachers/">「미래교사를 위한 AI활용론」</a>, <a href="https://taehyeonglim.github.io/ai-for-professors/">「초안은 AI가, 결정은 교수가」</a></p>
+ <p>통계와 사건은 2026년 11월까지 나온 자료를 따랐습니다. 요금은 2026년 기준 예시입니다.</p>
+ <p class="hits"><span>이 책을 펼친 횟수</span><img src="https://hits.sh/taehyeonglim.github.io/ai-for-students.svg?style=flat-square&amp;label=%EB%88%84%EC%A0%81&amp;color=b45309&amp;labelColor=1d5a45" alt="누적 방문 횟수" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.style.display='none'"></p>
+</footer>
+</div>
+
+<div class="sheet" id="sheet" role="dialog" aria-live="polite" aria-labelledby="sh-t">
+ <div class="in"><button id="sh-x" aria-label="닫기">×</button><h4 id="sh-t"></h4><p id="sh-d"></p></div>
+</div>
+
+<script>
+{
+const G={
+ hepi:["HEPI","영국 고등교육정책연구소(Higher Education Policy Institute). 해마다 영국 대학생의 생성형 AI 사용을 조사해 발표합니다."],
+ genai:["생성형 AI","글, 그림, 코드처럼 새로운 결과물을 만들어 내는 AI. ChatGPT, Claude, Gemini가 대표적입니다."],
+ syllabus:["강의계획서","수업의 목표, 주차별 내용, 평가 방법, 수업 규칙을 적은 문서. 학기 초에 학습관리시스템이나 수강신청 화면에서 볼 수 있습니다."],
+ debt:["인지적 빚","AI로 쉽게 결과물을 얻으면 당장은 편하지만, 머리를 쓰지 않은 대가를 나중에 치르게 된다는 뜻. MIT 미디어랩 연구진이 붙인 이름입니다."],
+ offload:["인지적 오프로딩","머리를 덜 써도 되는 일을 도구에 맡기는 것. 계산기에 계산을 맡기듯, 일은 넘기고 판단은 내가 합니다."],
+ surrender:["인지적 항복","무엇이 맞는지 따지는 판단 자체를 AI에 넘기는 것. AI가 틀려도 그대로 따라가게 됩니다. 와튼스쿨 연구진이 붙인 이름입니다."],
+ crt:["추론 문제(CRT)","직관적으로 떠오르는 답이 틀리기 쉬워, 한 번 더 따져 봐야 맞힐 수 있도록 만든 문제. 인지 반응 검사(Cognitive Reflection Test)라고도 합니다."],
+ halluc:["환각","AI가 존재하지 않는 사실, 논문, 판례 따위를 그럴듯하게 지어내는 현상. 영어로는 hallucination이라고 합니다."],
+ detector:["AI 탐지기","글이 AI로 쓰였을 가능성을 확률로 추정하는 도구. 누가 썼는지를 밝혀 주지는 못합니다."],
+ version:["버전 기록","문서가 언제, 어떻게 바뀌었는지 저장해 두는 기능. 구글 문서, 워드, 한글 등에서 이전 상태를 되짚어 볼 수 있습니다."],
+ studymode:["학습 모드","답을 바로 주기보다 질문으로 이끌고 이해를 확인하도록 만든 AI 서비스의 기능. ChatGPT Study Mode, Claude Learning Mode, Gemini Guided Learning 등이 있습니다."],
+ disclose:["AI 사용 공개","과제나 논문에 AI를 어디에, 무엇을 위해 썼는지 밝히는 것. 학술 출판사들도 저자에게 요구합니다."],
+ agent:["에이전트(AI agent)","질문에 답하는 데서 그치지 않고, 목표를 받아 계획을 세우고 도구를 직접 써서 여러 단계의 일을 스스로 끝내는 AI."],
+ agi:["AGI(범용 인공지능)","사람처럼 거의 모든 지적 작업을 해낼 수 있는 AI를 가리키는 말. 아직 합의된 정의가 없어 누가 어떤 기준으로 말하는지 함께 봐야 한다."],
+ vibe:["바이브 코딩","코드를 한 줄씩 직접 쓰는 대신, 원하는 것을 말로 설명하고 AI가 만든 결과를 돌려 보며 고쳐 나가는 방식. 안드레 카파시가 2025년에 붙인 이름."],
+ tshape:["T자형 전문성","한 분야의 깊은 전문성(세로)과 인접 분야를 두루 이해하는 넓이(가로)를 함께 갖춘 모습."],
+ literacy:["AI 리터러시","AI의 원리와 한계를 알고, 일을 나눠 맡기고, 결과를 확인하며 책임 있게 쓰는 능력. 프롬프트 요령보다 습관에 가깝다."],
+ regression:["회귀 검사","무언가를 고친 뒤, 이전에 잘 되던 기능이 여전히 잘 되는지 자동으로 다시 확인하는 검사."],
+ terminal:["터미널","글자로 명령을 입력해 컴퓨터를 다루는 창. 코딩 에이전트 도구 가운데 상당수가 여기서 돌아간다."],
+ lms:["학습관리시스템(LMS)","강의자료, 공지, 과제 제출을 한곳에서 다루는 학교의 온라인 수업 공간."]
+};
+const $=i=>document.getElementById(i),sh=$("sheet");
+$("gl").innerHTML=Object.values(G).map(([t,d])=>`<dt>${t}</dt><dd>${d}</dd>`).join("");
+let last=null;
+document.addEventListener("click",e=>{
+ const b=e.target.closest(".term");
+ if(b){const g=G[b.dataset.t];if(!g)return;$("sh-t").textContent=g[0];$("sh-d").textContent=g[1];sh.classList.add("on");last=b;$("sh-x").focus();return}
+ if(!e.target.closest("#sheet"))sh.classList.remove("on");
+});
+const close=()=>{sh.classList.remove("on");if(last)last.focus()};
+$("sh-x").addEventListener("click",close);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&sh.classList.contains("on"))close()});
+document.querySelectorAll(".prompt .copy").forEach(b=>b.addEventListener("click",async()=>{
+ const t=b.parentElement.querySelector("p").textContent.replace(/^“|”$/g,"");
+ try{await navigator.clipboard.writeText(t);b.textContent="복사됨"}catch(_){b.textContent="길게 눌러 복사"}
+ setTimeout(()=>b.textContent="복사",1800);
+}));
+}
+</script>
+</body>
+</html>
